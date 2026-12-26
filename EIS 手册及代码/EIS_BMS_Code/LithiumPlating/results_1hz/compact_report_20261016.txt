@@ -1,0 +1,28 @@
+2026-10-16 析锂简化上报及小面板版本
+工程：D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\N32L406.uvprojx
+目标Release，N32L406CB，ARMCLANG6.16，编译4秒，0错误、0警告。
+Code=70036 RO-data=16724 RW-data=2368 ZI-data=21048 字节。
+未压缩Code+RO+RW=89128字节；链接器实际ROM=88456字节（86.38KiB）。
+RAM=23416字节（22.87KiB），24KiB中剩余1160字节，含工程预留栈，未测硬件栈峰值。
+正常基线/1Hz算法未改变。结果协议升级为3，CUD 0xBB固定127字节。
+头10字节：版本、模型、序号、电芯数量、来源标记；13项各9字节：编号uint32、状态uint8、疑似程度float32。
+状态0待判断、1未见疑似趋势、2疑似析锂。疑似程度为原生MCU评分，仅疑似时上报，其他状态为0、页面显示横线。
+0xBC/0xBD通道选择和详细证据已移除；0xBE/0xBF隐藏工程验证输入和事务应答保留，不属于诊断证据上报。
+固件19项、上位机37项现有Python测试通过，JS显示检查通过。
+353条原始频率/实部的double比特保持检查通过（测试编译实际C算法/服务）。
+图表/数据分析/析锂页的plot-panel边界均为x368 y429 width674 height613（本次浏览器视口）。
+切页前后top-display/main/lower边界一致；电芯表clientHeight383、scrollHeight457，在框内滚动。
+预览使用模拟MCU协议3数据，不是硬件识别结果。
+上位机V1.5.16单文件和便携zip已生成；单文件启动自检退出0，frozen=true，运行日志未写文件。
+未烧录，未连接真实串口。基线体系匹配/SOH标定资格检查及静置等门禁继续有效，资格未满足显示待判断。
+本次固件与V1.5.16上位机需要配套升级。未加算法备份不修改。
+
+产物及SHA256：
+D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\BMSCube_N32L406.bin
+88456 bytes, SHA256 e0b4f695779059e17aba1fea14d3318cd18df2724fa16b1678ef634146d1a51c
+D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\Objects\BMSCube_N32L406.axf
+638928 bytes, SHA256 228efd964f692f38fb7b01881a33221748683ef6265fbf8d91229e7a4adc8bce
+D:\EIS_Code\Code\tools\release\EIS_Upper_PC.exe
+44332699 bytes, SHA256 db81b982ed64cefc2aeaecbce316391976ca05b91996e424467784413aad99ae
+D:\EIS_Code\Code\tools\release\EIS_Upper_PC_Portable.zip
+45268311 bytes, SHA256 9794d2dfa348540f425b7ca1cc679b95121428fc619e76be06ebc04a97e42f9e

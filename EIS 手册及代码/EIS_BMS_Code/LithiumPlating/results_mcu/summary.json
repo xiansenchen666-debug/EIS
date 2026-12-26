@@ -1,0 +1,27 @@
+{
+  "training_spectra": 206,
+  "training_cells": 17,
+  "conditions": 12,
+  "followup_aged_states": 18,
+  "followup_aged_hits": 18,
+  "identified_cells": [
+    "46701",
+    "46931",
+    "47001",
+    "47971",
+    "48051",
+    "48061",
+    "48231",
+    "48241",
+    "48281",
+    "48421",
+    "48581"
+  ],
+  "bol_control_states": 3,
+  "bol_control_hits": 0,
+  "firmware_feature_count": 11,
+  "workspace_bytes": 236,
+  "per_cell_result_bytes": 152,
+  "normal_combined_calibration_flags": 1,
+  "normal_combined_calibration_n": 17
+}

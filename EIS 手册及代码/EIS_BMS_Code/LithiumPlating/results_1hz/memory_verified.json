@@ -1,0 +1,38 @@
+{
+  "Code": 70180,
+  "RO_data": 16772,
+  "RW_data": 2368,
+  "ZI_data": 21216,
+  "Flash_uncompressed": 89320,
+  "ROM_actual": 88648,
+  "RAM": 23584,
+  "RAM_capacity": 24576,
+  "RAM_unallocated": 992,
+  "symbols": {
+    "lp_raw_points": {
+      "address": "0x08011fa8",
+      "bytes": 5648,
+      "section": "ssp_plating_z1.o(.rodata.lp_raw_points)"
+    },
+    "lp_raw_spectra": {
+      "address": "0x080135b8",
+      "bytes": 5800,
+      "section": "ssp_plating_z1.o(.rodata.lp_raw_spectra)"
+    },
+    "sWork": {
+      "address": "0x20004440",
+      "bytes": 540,
+      "section": "ssp_lithium_plating_service.o(.bss.sWork)"
+    },
+    "sLiveHistory": {
+      "address": "0x20002360",
+      "bytes": 884,
+      "section": "ssp_lithium_plating_service.o(.bss.sLiveHistory)"
+    },
+    "sReplayHistory": {
+      "address": "0x200027a4",
+      "bytes": 608,
+      "section": "ssp_lithium_plating_service.o(.bss.sReplayHistory)"
+    }
+  }
+}

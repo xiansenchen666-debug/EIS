@@ -1,0 +1,28 @@
+{
+  "model_version": "0x0301",
+  "comparison": "absolute; no prior required",
+  "source_sha256": "7ff4e65902c7fb3a43f360abf058ff90fb128b0eef26745386769d1a8b250c9d",
+  "algorithm_sha256": "d923b371b23f619f68ad088dd32041f36f449252cd7a94b4a8d1dd944eb279d2",
+  "followup_states": 20,
+  "status_counts": {
+    "suspected": 18,
+    "range": 1,
+    "single_frequency_watch": 1
+  },
+  "checked_features": 152,
+  "unknown_soh_excluded": 103,
+  "suspected_cells": [
+    "46701",
+    "46931",
+    "47001",
+    "47971",
+    "48051",
+    "48061",
+    "48231",
+    "48241",
+    "48281",
+    "48421",
+    "48581"
+  ],
+  "note": "Replay checks algorithm consistency, not diagnostic performance or confirmed metallic lithium. Temperature and SOC in validation inputs include experimental assumptions."
+}

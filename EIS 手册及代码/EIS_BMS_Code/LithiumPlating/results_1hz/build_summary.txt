@@ -1,0 +1,19 @@
+﻿1 Hz实部增量版本构建记录（2026-10-14）
+工程：D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\N32L406.uvprojx
+目标Release，芯片N32L406CB，ARMCLANG6.16，0错误、0警告，5秒。
+Code=70180 RO-data=16772 RW-data=2368 ZI-data=21216 字节。
+Flash未压缩Code+RO+RW=89320字节；链接器ROM=88648字节（86.57 KiB）。
+RAM=23584字节（23.03 KiB），24KiB中剩余992字节；已包含工程预留栈，非硬件栈峰值测量。
+原始点RO段：0x08011fa8，5648字节。
+原始记录/条件RO段：0x080135b8，5800字节。合计11448字节。
+不存在原多指标lp_baseline特征基线符号。原始表直接读Flash，工作区540字节、单通道结果60字节。
+19项固件测试、31项上位机测试通过；实际C原始数据接口读回353点，逐个double比特与原始快照相同。
+涵盖真实前后样本经C服务回放/PC解码、正增长但低于正常预计、正常预计增长、不混电芯、缺参考、SOH不外推、条件变化、重复文件去重、忙/乱序/超时及实测资格门禁。
+上位机V1.5.14打包完成；EXE启动自检退出0，未打开串口。
+旧多指标固件由新版上位机拒绝。当前协议2、模型0x0201。
+BIN：D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\BMSCube_N32L406.bin（88648字节）
+AXF：D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\Objects\BMSCube_N32L406.axf（639836字节）
+上位机：D:\EIS_Code\Code\tools\release_plating\EIS_Upper_PC.exe（44337026字节）
+未烧录，未完成真实UART、执行耗时或硬件电芯识别验证。
+
+额外核对ARM BIN中RO段：353条原始频率/实部逐位与原始快照一致，见flash_raw_bitcheck.txt。

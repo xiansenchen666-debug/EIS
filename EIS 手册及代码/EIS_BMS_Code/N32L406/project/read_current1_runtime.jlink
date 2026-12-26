@@ -1,0 +1,26 @@
+device N32L406CB
+si SWD
+speed 1000
+connect
+
+// gSSP_EIS_CudMonitor: tick, current_mA, sense_uV, CURRENT1 raw, validity/faults.
+mem32 0x200004E8 9
+
+// Start of sBQDev. ADC_CTRL1..4 mirrors are bytes 10..13.
+mem8 0x20000DE0 64
+
+// DataCenter.Sample.current is packed and unaligned at gDataCenter + 0xC3.
+mem8 0x200001EF 4
+
+// Current sample tick/valid, BQ ready, cached CS voltage and protection current.
+mem32 0x200015D4 1
+mem8 0x200015D8 10
+mem32 0x200015EC 1
+mem32 0x20000618 1
+
+// EIS state, background monitor step and wake state.
+mem8 0x20002E09 2
+mem8 0x20002E18 1
+
+g
+exit

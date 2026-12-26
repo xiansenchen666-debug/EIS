@@ -1,0 +1,11 @@
+device N32L406CB
+si SWD
+speed 100
+h
+regs
+mem32 0xE000ED28 1
+mem32 0xE000ED2C 1
+mem32 0xE000ED30 1
+mem32 0x40004400 8
+g
+exit

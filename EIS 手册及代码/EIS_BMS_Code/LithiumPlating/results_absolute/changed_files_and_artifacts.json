@@ -1,0 +1,46 @@
+{
+  "CubeCommon/L3_SSP/SSP_PLATING_Z1.c": {
+    "bytes": 10026,
+    "sha256": "d923b371b23f619f68ad088dd32041f36f449252cd7a94b4a8d1dd944eb279d2"
+  },
+  "CubeCommon/L3_SSP/SSP_PLATING_Z1.h": {
+    "bytes": 3252,
+    "sha256": "0765985c9799e6fd67241eacf1cdfd96cde09a8c1055b9ea1bc567053df4ce76"
+  },
+  "CubeCommon/L3_SSP/SSP_LITHIUM_PLATING_SERVICE.c": {
+    "bytes": 9484,
+    "sha256": "07afb6de43f5c85a96c5ed14a15562476d2462eaa5e5d584275bc92b0c55088b"
+  },
+  "CubeCommon/L3_SSP/SSP_LITHIUM_PLATING_SERVICE.h": {
+    "bytes": 1849,
+    "sha256": "5a9ac28f230a7237c346148dc44600be2ba506f9f4de3f208086e561ea443398"
+  },
+  "LithiumPlating/README.txt": {
+    "bytes": 6263,
+    "sha256": "080abf0f8af1fefa55778a51bff9bebbc46b880c698cb92492bb2308104db329"
+  },
+  "LithiumPlating/validate_multifrequency.py": {
+    "bytes": 4167,
+    "sha256": "7cfe5b4bf1a9b30b8a0acfb179c5cb77cdcefb662b732f98f5a3de92d08ead1a"
+  },
+  "LithiumPlating/validate_absolute.py": {
+    "bytes": 4890,
+    "sha256": "1198e99814929c33e169311efbe3e220aeaf0688c1c2e8aec38eeb26ab5d04f9"
+  },
+  "tests/test_plating_z1.py": {
+    "bytes": 17908,
+    "sha256": "afe97b1d0d3096e72e3ae0ff73d0e24d2a8cace98f49ce1704185759ed1c7777"
+  },
+  "CUD_EIS_PROTOCOL.md": {
+    "bytes": 8756,
+    "sha256": "efe80b7e2f299bfed374ee5dc4e544eae9d950b5276d7f54ce40a518efe88544"
+  },
+  "N32L406/project/BMSCube_N32L406.bin": {
+    "bytes": 100944,
+    "sha256": "a5969374010cc283dab097374e9df094c6ea1114a934b8b5faebec87f3aa9c91"
+  },
+  "N32L406/project/Objects/BMSCube_N32L406.axf": {
+    "bytes": 653156,
+    "sha256": "5080a32c8432278caa0af938b370c9a8031e225d4cfed70ae58bd7ebee1d46ae"
+  }
+}

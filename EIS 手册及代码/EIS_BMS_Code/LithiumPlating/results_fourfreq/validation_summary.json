@@ -1,0 +1,18 @@
+{
+  "raw_spectra": 223,
+  "normal_spectra": 206,
+  "normal_cells": 17,
+  "raw_feature_count": 1784,
+  "max_feature_replay_error_mohm": 4.201981170126601e-06,
+  "followup_pairs": 8,
+  "within_domain": 7,
+  "suspected": 1,
+  "single_frequency_watch": 5,
+  "no_deviation": 1,
+  "bol_false_alarm_count": 0,
+  "normal_repeat_pairs": 56,
+  "normal_repeat_alarms": 0,
+  "result_bytes": 400,
+  "workspace_bytes": 36,
+  "history_bytes": 124
+}

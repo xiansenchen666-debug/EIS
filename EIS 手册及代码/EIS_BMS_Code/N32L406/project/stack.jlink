@@ -1,0 +1,6 @@
+device N32L406CB
+si SWD
+speed 4000
+h
+mem32 0x20002318 32
+exit

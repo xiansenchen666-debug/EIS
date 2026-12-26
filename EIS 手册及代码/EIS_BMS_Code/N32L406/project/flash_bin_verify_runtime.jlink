@@ -1,0 +1,12 @@
+exitonerror 1
+device N32L406CB
+si SWD
+speed 100
+connect
+halt
+loadbin D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\BMSCube_N32L406.bin, 0x08000000
+verifybin D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\BMSCube_N32L406.bin, 0x08000000
+mem32 0x08000000, 4
+mem32 0x0800E000, 4
+mem32 0x0800E800, 4
+exit

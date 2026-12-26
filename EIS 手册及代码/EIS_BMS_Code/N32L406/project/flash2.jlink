@@ -1,0 +1,12 @@
+r
+device N32L406CB
+si SWD
+speed 4000
+erase
+loadfile C:\gitlab\BMSCube\software\N32L406\project\Objects\BMSCube_N32L406.axf
+r
+g
+sleep 2000
+h
+mem32 0x20005FC0 2
+exit

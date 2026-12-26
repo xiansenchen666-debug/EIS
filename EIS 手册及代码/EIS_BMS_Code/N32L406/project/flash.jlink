@@ -1,0 +1,8 @@
+device N32L406CB
+si SWD
+speed 4000
+erase
+loadfile C:\gitlab\BMSCube\software\N32L406\project\Objects\BMSCube_N32L406.axf
+r
+g
+exit

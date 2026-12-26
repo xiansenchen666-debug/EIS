@@ -1,0 +1,24 @@
+2026-10-21 四频绝对值算法接入记录
+
+算法：模型0x0301，四频Re/Im绝对值对当前T/SOC/SOH中大正常区间，两频越界；首次合格测量即可判定。
+确认来源：聊天“学习析锂相关论文”2026-10-20绝对值算法及分析结果。
+改动前相关文件备份：LithiumPlating/backup_before_absolute_20261021_114724.zip。
+
+验证：python -m unittest discover -s tests -p test_plating_z1.py -v，21项全部通过。
+覆盖首次无前测、实测各通道首扫、重复去重、前测偏移不抵消、双侧虚部越界、同频只计一票、范围/缺SOH门控、忙/超时、CUD格式及Flash原数值。
+原生C回放：20个跟踪状态（22份谱），18多频疑似、1单频观察、1超SOH范围；152个特征与区间比较一致。
+103份缺SOH谱保持条件不满足。上述结果为实现一致性，不是析锂诊断性能。
+旧验证入口validate_multifrequency.py已执行确认，导向当前绝对值回放，历史结果未覆盖。
+
+编译：N32L406/project/N32L406.uvprojx，Release，N32L406CB，ARMCLANG 6.16。
+耗时7秒，0 Error(s)，0 Warning(s)。
+Code 69768 B；RO-data 29480 B；RW-data 2368 B；ZI-data 19856 B。
+Flash代码/RO/RW未压缩合计101616 B；链接压缩后ROM/BIN 100944 B（98.58 KiB）。
+RAM=RW+ZI=22224 B（21.70 KiB），24 KiB RAM区域剩余2352 B。
+链接应用Flash上限112 KiB，当前使用98.58 KiB；不把AXF调试文件大小当Flash占用。
+产物：N32L406/project/BMSCube_N32L406.bin，100944 B。
+      N32L406/project/Objects/BMSCube_N32L406.axf，653156 B。
+哈希见changed_files_and_artifacts.json；日志keil_absolute_20261021.log。
+
+默认实测仍受DR19_LP_BASELINE_CELL_MATCH=0、DR19_LP_SOH_CALIBRATED=0约束，条件未确认时只报待判断。
+本次未烧录、未测真实板上时序或栈峰值。上位机目录未改动，结果协议3/127字节兼容；模型号变为0x0301。

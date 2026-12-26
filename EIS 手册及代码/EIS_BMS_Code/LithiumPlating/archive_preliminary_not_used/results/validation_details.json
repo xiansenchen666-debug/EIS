@@ -1,0 +1,1125 @@
+[
+  {
+    "cell": "46701",
+    "soh": 91.05,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\46701-3.69376V-91.05%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "46931",
+    "soh": 79.85,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\46931-3.69427V-79.85%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "46931",
+    "soh": 90.6,
+    "status": "no_deviation",
+    "score": 0.6020365891759776,
+    "Rarc": 9.727938280420476,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\46931-3.70042V-90.60%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "no_deviation",
+      "label": "未检出明显偏离（不排除析锂）",
+      "score": 0.6020365891759776,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 9.039412347622271,
+          "baseline": 19.095171639999993,
+          "residual": -10.055759292377722,
+          "threshold": 3.846593533333332,
+          "score": 2.6141985643239334,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 12.096833791835122,
+          "baseline": 23.565136133890178,
+          "residual": -11.468302342055056,
+          "threshold": 8.632886825627196,
+          "score": 1.3284434944763521,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 3.0573461522111973,
+          "baseline": 2.8035712239999997,
+          "residual": 0.2537749282111976,
+          "threshold": 1.4341144800000003,
+          "score": -0.17695583703415196,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 3.0301899999999997,
+          "baseline": 4.782721508,
+          "residual": -1.7525315080000001,
+          "threshold": 4.01089279,
+          "score": 0.4369429949285681,
+          "hit": false,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -2.5687705846575346,
+          "baseline": -5.441350097714693,
+          "residual": 2.8725795130571585,
+          "threshold": 4.771436760993097,
+          "score": 0.6020365891759776,
+          "hit": false,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.9564232408701667,
+          "baseline": -0.28936224259271265,
+          "residual": 1.2457854834628794,
+          "threshold": 0.2513340255627365,
+          "score": 4.956692515760919,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 15.126747252456587,
+          "baseline": 17.805535230652307,
+          "residual": -2.67878797819572,
+          "threshold": 0.8903559390993275,
+          "score": 3.00867087033254,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 8.110736795772088,
+          "baseline": 11.610293009017926,
+          "residual": -3.499556213245839,
+          "threshold": 1.3092442381504843,
+          "score": 2.6729590333653244,
+          "hit": true,
+          "family": "support"
+        },
+        "Rarc": {
+          "label": "Rct 相关等效弧阻 Rarc",
+          "unit": "mΩ",
+          "value": 9.727938280420476,
+          "baseline": 31.13171819350254,
+          "residual": -21.40377991308206,
+          "threshold": 3.772739228005636,
+          "score": 5.673273083439862,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 90.6,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "47001",
+    "soh": 81.25,
+    "status": "suspected",
+    "score": 1.8252352209526468,
+    "Rarc": 11.405689855420972,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47001-3.69578V-81.25%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "suspected",
+      "label": "疑似析锂相关偏离",
+      "score": 1.8252352209526468,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 10.483875239779845,
+          "baseline": 24.78506765328345,
+          "residual": -14.301192413503603,
+          "threshold": 3.846593533333332,
+          "score": 3.7178850038544775,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 13.895674251752684,
+          "baseline": 35.20256605426489,
+          "residual": -21.306891802512208,
+          "threshold": 8.632886825627196,
+          "score": 2.4681073936080726,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 3.3197212794019206,
+          "baseline": 4.661988020719296,
+          "residual": -1.342266741317375,
+          "threshold": 1.4341144800000003,
+          "score": 0.9359550858989826,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 3.3563400000000003,
+          "baseline": 9.823455630491118,
+          "residual": -6.467115630491118,
+          "threshold": 4.01089279,
+          "score": 1.6123880564982935,
+          "hit": true,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -2.542020042899858,
+          "baseline": -11.251014473612674,
+          "residual": 8.708994430712817,
+          "threshold": 4.771436760993097,
+          "score": 1.8252352209526468,
+          "hit": true,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.876080003688266,
+          "baseline": -0.5025642569090498,
+          "residual": 1.3786442605973157,
+          "threshold": 0.2513340255627365,
+          "score": 5.485306883978535,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 16.15219567544423,
+          "baseline": 19.7842115058996,
+          "residual": -3.6320158304553694,
+          "threshold": 0.8903559390993275,
+          "score": 4.079285228477803,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 9.211374698032145,
+          "baseline": 11.036491078919102,
+          "residual": -1.825116380886957,
+          "threshold": 1.3092442381504843,
+          "score": 1.394022847459863,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 81.25,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "47001",
+    "soh": 91.26,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47001-3.70083V-91.26%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "47761",
+    "soh": 100.0,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47761-3.70732V-100%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "47761",
+    "soh": 100.0,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47761-3.70732V-100%-EIS2.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "47761",
+    "soh": 100.0,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47761-3.70732V-100%-EIS3.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "47971",
+    "soh": 86.99,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47971-3.69556V-86.99%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "47971",
+    "soh": 95.2,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\47971-3.70035V-95.20%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "48051",
+    "soh": 94.87,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48051-3.69312V-94.87%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "48061",
+    "soh": 84.87,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48061-3.69455V-84.87%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "48061",
+    "soh": 90.48,
+    "status": "no_deviation",
+    "score": 0.5766298945128373,
+    "Rarc": 8.182968589203655,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48061-3.69899V-90.48%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "no_deviation",
+      "label": "未检出明显偏离（不排除析锂）",
+      "score": 0.5766298945128373,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 7.965763424194456,
+          "baseline": 19.090685511999993,
+          "residual": -11.124922087805537,
+          "threshold": 3.846593533333332,
+          "score": 2.8921491161986754,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 11.263769167438536,
+          "baseline": 23.55143232441731,
+          "residual": -12.287663156978773,
+          "threshold": 8.632886825627196,
+          "score": 1.4233550613106816,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 3.677600306146233,
+          "baseline": 2.8059467992,
+          "residual": 0.8716535069462328,
+          "threshold": 1.4341144800000003,
+          "score": -0.6077991116484875,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 2.46841,
+          "baseline": 4.7812106864,
+          "residual": -2.3128006863999997,
+          "threshold": 4.01089279,
+          "score": 0.5766298945128373,
+          "hit": false,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -3.518316352736269,
+          "baseline": -5.4400203408012775,
+          "residual": 1.9217039880650084,
+          "threshold": 4.771436760993097,
+          "score": 0.40275164155482523,
+          "hit": false,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.8369086136806327,
+          "baseline": -0.2894468186531401,
+          "residual": 1.1263554323337728,
+          "threshold": 0.2513340255627365,
+          "score": 4.481507944703726,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 14.854665174926986,
+          "baseline": 17.80585194091916,
+          "residual": -2.9511867659921727,
+          "threshold": 0.8903559390993275,
+          "score": 3.314614567492586,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 6.802662148474454,
+          "baseline": 11.624271822656008,
+          "residual": -4.821609674181554,
+          "threshold": 1.3092442381504843,
+          "score": 3.6827427103997374,
+          "hit": true,
+          "family": "support"
+        },
+        "Rarc": {
+          "label": "Rct 相关等效弧阻 Rarc",
+          "unit": "mΩ",
+          "value": 8.182968589203655,
+          "baseline": 31.160441470870047,
+          "residual": -22.977472881666394,
+          "threshold": 3.772739228005636,
+          "score": 6.090395199090624,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 90.48,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "48231",
+    "soh": 95.6,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48231-3.70251V-95.60%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "48241",
+    "soh": 84.63,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48241-3.69524V-84.63%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "48241",
+    "soh": 95.28,
+    "status": "no_deviation",
+    "score": 0.607600902826334,
+    "Rarc": 9.90151177002279,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48241-3.70068V-95.28%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "no_deviation",
+      "label": "未检出明显偏离（不排除析锂）",
+      "score": 0.607600902826334,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 9.069811927631752,
+          "baseline": 18.913095799999997,
+          "residual": -9.843283872368245,
+          "threshold": 3.846593533333332,
+          "score": 2.558961269775332,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 11.875821715041123,
+          "baseline": 23.59725695351829,
+          "residual": -11.721435238477167,
+          "threshold": 8.632886825627196,
+          "score": 1.3577654236913481,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 2.7490207048487103,
+          "baseline": 2.669487645866666,
+          "residual": 0.07953305898204421,
+          "threshold": 1.4341144800000003,
+          "score": -0.05545795687248357,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 3.0596099999999997,
+          "baseline": 4.805955448533333,
+          "residual": -1.7463454485333334,
+          "threshold": 4.01089279,
+          "score": 0.4354006800898145,
+          "hit": false,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -2.3809457770276414,
+          "baseline": -5.280075060785807,
+          "residual": 2.8991292837581653,
+          "threshold": 4.771436760993097,
+          "score": 0.607600902826334,
+          "hit": false,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 1.0091485634916466,
+          "baseline": -0.23189939375522498,
+          "residual": 1.2410479572468716,
+          "threshold": 0.2513340255627365,
+          "score": 4.937842993873063,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 14.319645338586529,
+          "baseline": 17.6810896463653,
+          "residual": -3.361444307778772,
+          "threshold": 0.8903559390993275,
+          "score": 3.775393817419992,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 8.176686743307195,
+          "baseline": 11.133567709239912,
+          "residual": -2.956880965932717,
+          "threshold": 1.3092442381504843,
+          "score": 2.258463989965525,
+          "hit": true,
+          "family": "support"
+        },
+        "Rarc": {
+          "label": "Rct 相关等效弧阻 Rarc",
+          "unit": "mΩ",
+          "value": 9.90151177002279,
+          "baseline": 29.229286588654528,
+          "residual": -19.327774818631738,
+          "threshold": 3.772739228005636,
+          "score": 5.123008416579293,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 95.28,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "48281",
+    "soh": 84.39,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48281-3.69530V-84.39%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  },
+  {
+    "cell": "48281",
+    "soh": 93.85,
+    "status": "no_deviation",
+    "score": 0.6042866731549975,
+    "Rarc": 9.255120354807303,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48281-3.69928V-93.85%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "no_deviation",
+      "label": "未检出明显偏离（不排除析锂）",
+      "score": 0.6042866731549975,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 8.657287493966589,
+          "baseline": 19.21667094,
+          "residual": -10.559383446033412,
+          "threshold": 3.846593533333332,
+          "score": 2.7451258768386153,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 11.503970856136343,
+          "baseline": 23.93628097378047,
+          "residual": -12.432310117644127,
+          "threshold": 8.632886825627196,
+          "score": 1.4401104020891522,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 2.9376154637001006,
+          "baseline": 2.7392327290000003,
+          "residual": 0.19838273470010037,
+          "threshold": 1.4341144800000003,
+          "score": -0.13833117053535388,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 2.88014,
+          "baseline": 4.823639593,
+          "residual": -1.9434995930000003,
+          "threshold": 4.01089279,
+          "score": 0.4845553583096397,
+          "hit": false,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -2.5940487009831035,
+          "baseline": -5.477364347453079,
+          "residual": 2.883315646469976,
+          "threshold": 4.771436760993097,
+          "score": 0.6042866731549975,
+          "hit": false,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.9753674342960637,
+          "baseline": -0.28707164095613547,
+          "residual": 1.2624390752521992,
+          "threshold": 0.2513340255627365,
+          "score": 5.022953308552633,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 14.397997216302231,
+          "baseline": 17.79695766092517,
+          "residual": -3.3989604446229382,
+          "threshold": 0.8903559390993275,
+          "score": 3.81752992860505,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 7.744199326341693,
+          "baseline": 11.231700139653197,
+          "residual": -3.487500813311504,
+          "threshold": 1.3092442381504843,
+          "score": 2.663751125793117,
+          "hit": true,
+          "family": "support"
+        },
+        "Rarc": {
+          "label": "Rct 相关等效弧阻 Rarc",
+          "unit": "mΩ",
+          "value": 9.255120354807303,
+          "baseline": 30.353796098132587,
+          "residual": -21.098675743325284,
+          "threshold": 3.772739228005636,
+          "score": 5.592402354953795,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 93.85,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "48421",
+    "soh": 87.3,
+    "status": "suspected",
+    "score": 1.0026101962778746,
+    "Rarc": 9.583941910661439,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48421-3.69558V-87.30%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "suspected",
+      "label": "疑似析锂相关偏离",
+      "score": 1.0026101962778746,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 8.947650720851168,
+          "baseline": 21.067153482333747,
+          "residual": -12.119502761482579,
+          "threshold": 3.846593533333332,
+          "score": 3.150710532958291,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 12.582031909854743,
+          "baseline": 27.50800295309313,
+          "residual": -14.925971043238386,
+          "threshold": 8.632886825627196,
+          "score": 1.7289663752952056,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 3.820117927132658,
+          "baseline": 3.4779780105929987,
+          "residual": 0.34213991653965925,
+          "threshold": 1.4341144800000003,
+          "score": -0.2385722488065661,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 2.67007,
+          "baseline": 6.691432007431412,
+          "residual": -4.021362007431412,
+          "threshold": 4.01089279,
+          "score": 1.0026101962778746,
+          "hit": true,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -3.4281332421187747,
+          "baseline": -7.8625808621947275,
+          "residual": 4.434447620075953,
+          "threshold": 4.771436760993097,
+          "score": 0.9293736545620682,
+          "hit": false,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.7999941488004714,
+          "baseline": -0.40760736570853684,
+          "residual": 1.2076015145090082,
+          "threshold": 0.2513340255627365,
+          "score": 4.804767328280325,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 15.115077272505216,
+          "baseline": 18.68506600307756,
+          "residual": -3.5699887305723426,
+          "threshold": 0.8903559390993275,
+          "score": 4.009619719259352,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 7.469812396984391,
+          "baseline": 11.118141601527356,
+          "residual": -3.6483292045429643,
+          "threshold": 1.3092442381504843,
+          "score": 2.786591758995869,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 87.3,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "48421",
+    "soh": 92.28,
+    "status": "no_deviation",
+    "score": 0.5926692970519415,
+    "Rarc": 8.063359939205636,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48421-3.69970V-92.28%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "no_deviation",
+      "label": "未检出明显偏离（不排除析锂）",
+      "score": 0.5926692970519415,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 7.804788053907018,
+          "baseline": 19.157977431999996,
+          "residual": -11.353189378092978,
+          "threshold": 3.846593533333332,
+          "score": 2.9514918276937556,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 11.055296516592964,
+          "baseline": 23.75698946651039,
+          "residual": -12.701692949917426,
+          "threshold": 8.632886825627196,
+          "score": 1.4713146606082865,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 3.617804984175858,
+          "baseline": 2.7703131712,
+          "residual": 0.847491812975858,
+          "threshold": 1.4341144800000003,
+          "score": -0.5909512976787304,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 2.42674,
+          "baseline": 4.8038730104,
+          "residual": -2.3771330104,
+          "threshold": 4.01089279,
+          "score": 0.5926692970519415,
+          "hit": false,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -3.479237958029625,
+          "baseline": -5.459966694502537,
+          "residual": 1.980728736472912,
+          "threshold": 4.771436760993097,
+          "score": 0.4151220765756634,
+          "hit": false,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.835696064524063,
+          "baseline": -0.28817817774672816,
+          "residual": 1.1238742422707912,
+          "threshold": 0.2513340255627365,
+          "score": 4.471635862889788,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 14.70139928900183,
+          "baseline": 17.801101286916435,
+          "residual": -3.099701997914604,
+          "threshold": 0.8903559390993275,
+          "score": 3.4814189042757686,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 6.661712191594933,
+          "baseline": 11.414589618084776,
+          "residual": -4.752877426489842,
+          "threshold": 1.3092442381504843,
+          "score": 3.630245058938764,
+          "hit": true,
+          "family": "support"
+        },
+        "Rarc": {
+          "label": "Rct 相关等效弧阻 Rarc",
+          "unit": "mΩ",
+          "value": 8.063359939205636,
+          "baseline": 30.729592310357457,
+          "residual": -22.66623237115182,
+          "threshold": 3.772739228005636,
+          "score": 6.007897975798809,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 92.28,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "48581",
+    "soh": 85.06,
+    "status": "suspected",
+    "score": 1.5064929989518985,
+    "Rarc": 10.420838696674284,
+    "Rarc_valid": true,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48581-3.69647V-85.06%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "suspected",
+      "label": "疑似析锂相关偏离",
+      "score": 1.5064929989518985,
+      "metrics": {
+        "span_1_1000": {
+          "label": "1–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 9.591212729291598,
+          "baseline": 22.721777171381003,
+          "residual": -13.130564442089405,
+          "threshold": 3.846593533333332,
+          "score": 3.413556521713093,
+          "hit": true,
+          "family": "polarization"
+        },
+        "P_0.1Hz": {
+          "label": "0.1 Hz 总极化",
+          "unit": "mΩ",
+          "value": 12.91097276509987,
+          "baseline": 30.83596752387489,
+          "residual": -17.924994758775018,
+          "threshold": 8.632886825627196,
+          "score": 2.076361606590705,
+          "hit": true,
+          "family": "polarization"
+        },
+        "minusIm_0.1Hz": {
+          "label": "0.1 Hz 负虚部",
+          "unit": "mΩ",
+          "value": 3.3482972702908738,
+          "baseline": 4.027631625307189,
+          "residual": -0.6793343550163149,
+          "threshold": 1.4341144800000003,
+          "score": 0.4736960434402104,
+          "hit": false,
+          "family": "shape"
+        },
+        "arc_peak": {
+          "label": "中频弧峰高",
+          "unit": "mΩ",
+          "value": 3.02367,
+          "baseline": 8.281221903967095,
+          "residual": -5.257551903967095,
+          "threshold": 4.01089279,
+          "score": 1.310818358714369,
+          "hit": true,
+          "family": "shape"
+        },
+        "phase_1Hz": {
+          "label": "1 Hz 相位",
+          "unit": "°",
+          "value": -2.6886855978782096,
+          "baseline": -9.876821673256034,
+          "residual": 7.188136075377824,
+          "threshold": 4.771436760993097,
+          "score": 1.5064929989518985,
+          "hit": true,
+          "family": "shape"
+        },
+        "LF_slope": {
+          "label": "低频斜率",
+          "unit": "",
+          "value": 0.8473889651775433,
+          "baseline": -0.5053561893761878,
+          "residual": 1.352745154553731,
+          "threshold": 0.2513340255627365,
+          "score": 5.382260326770069,
+          "hit": true,
+          "family": "support"
+        },
+        "R0_cross": {
+          "label": "欧姆阻抗 R0",
+          "unit": "mΩ",
+          "value": 15.544110512738854,
+          "baseline": 19.41343703094565,
+          "residual": -3.8693265182067975,
+          "threshold": 0.8903559390993275,
+          "score": 4.345819855058144,
+          "hit": true,
+          "family": "support"
+        },
+        "span_10_1000": {
+          "label": "10–1000 Hz 极化跨度",
+          "unit": "mΩ",
+          "value": 8.340624474785052,
+          "baseline": 10.651852021703135,
+          "residual": -2.311227546918083,
+          "threshold": 1.3092442381504843,
+          "score": 1.7653142779402715,
+          "hit": true,
+          "family": "support"
+        }
+      },
+      "matched_temperature": 25.0,
+      "matched_soc": 50.0,
+      "soh": 85.06,
+      "interpretation": "分数 > 1 表示极化和频谱形状均超过老化留一电芯阈值；不是概率。"
+    }
+  },
+  {
+    "cell": "48581",
+    "soh": 94.27,
+    "status": "insufficient",
+    "score": null,
+    "Rarc": null,
+    "Rarc_valid": false,
+    "path": "深圳理工大学\\7深理工\\测试数据3\\01_按测试流程\\02_7.1_低温循环跟踪\\wkp-EIS\\48581-3.70076V-94.27%-EIS.txt",
+    "conditions": "25C/50SOC为分析假设，实测温度未记录",
+    "result": {
+      "status": "insufficient",
+      "label": "频率或阻抗实部非正，先检查测量质量"
+    }
+  }
+]

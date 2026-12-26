@@ -1,0 +1,1 @@
+PASS: ARM firmware BIN contains all 353 original frequency/real pairs, binary64 bits unchanged; size 5648 bytes.

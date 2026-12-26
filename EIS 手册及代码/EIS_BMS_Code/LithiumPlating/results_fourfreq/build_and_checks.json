@@ -1,0 +1,40 @@
+{
+  "project": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\N32L406\\project\\N32L406.uvprojx",
+  "target": "Release",
+  "mcu": "N32L406CB",
+  "toolchain": "ARMCLANG 6.16",
+  "code_bytes": 70248,
+  "ro_bytes": 29480,
+  "rw_bytes": 2368,
+  "zi_bytes": 21344,
+  "flash_load_bytes": 101424,
+  "ram_reserved_bytes": 23712,
+  "ram_limit_bytes": 24576,
+  "ram_unallocated_bytes": 864,
+  "errors": 0,
+  "warnings": 0,
+  "build_seconds": 3,
+  "firmware_software_tests": 23,
+  "host_plating_tests": 16,
+  "flashed": false,
+  "raw_flash_symbol": [
+    "    ssp_plating_z1.o(.text.LP_RawFeatureAt) refers to ssp_plating_z1.o(.rodata.lp_raw_spectra) for lp_raw_spectra",
+    "    ssp_plating_z1.o(.text.LP_RawPointAt) refers to ssp_plating_z1.o(.rodata.lp_raw_spectra) for lp_raw_spectra",
+    "    ssp_plating_z1.o(.text.lp_sources_valid) refers to ssp_plating_z1.o(.rodata.lp_raw_spectra) for lp_raw_spectra",
+    "    lp_raw_spectra                           0x08013898   Data       17840  ssp_plating_z1.o(.rodata.lp_raw_spectra)",
+    "    [Anonymous Symbol]                       0x08013898   Section        0  ssp_plating_z1.o(.rodata.lp_raw_spectra)",
+    "    0x08013898   0x08013898   0x000045b0   Data   RO         2329    .rodata.lp_raw_spectra  ssp_plating_z1.o"
+  ],
+  "artifacts": [
+    {
+      "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\N32L406\\project\\Objects\\BMSCube_N32L406.axf",
+      "bytes": 653996,
+      "sha256": "7b71c671c9a628e6043847cd9aad69950325396d488491941d18c7c61aa68f0d"
+    },
+    {
+      "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\N32L406\\project\\BMSCube_N32L406.bin",
+      "bytes": 101424,
+      "sha256": "dba44006e3aa7f29e7b40aff9686dfc3e3e9bb47b0a90258ccde8a95c539e5f1"
+    }
+  ]
+}

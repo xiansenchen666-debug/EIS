@@ -1,0 +1,25 @@
+{
+  "raw_spectra": 290,
+  "raw_saved_points": 353,
+  "raw_point_bytes": 5648,
+  "raw_metadata_bytes": 5800,
+  "paired_valid_cells": 3,
+  "paired_hits": 3,
+  "growth_pairs": 8,
+  "growth_comparable": 7,
+  "growth_hits": 5,
+  "growth_identified_cells": [
+    "47001",
+    "48061",
+    "48241",
+    "48281",
+    "48581"
+  ],
+  "bol_compared": 2,
+  "bol_hits": 0,
+  "normal_repeat_calibration_pairs": 15,
+  "normal_repeat_calibration_flags": 0,
+  "result_bytes": 60,
+  "workspace_bytes": 540,
+  "history_bytes": 68
+}

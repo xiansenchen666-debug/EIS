@@ -1,0 +1,10 @@
+device N32L406CB
+si SWD
+speed 4000
+r
+h
+loadfile D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\Objects\BMSCube_N32L406.axf
+r
+g
+sleep 1500
+exit

@@ -1,0 +1,10 @@
+﻿feature,label,family,states,hit_states,cells,hit_cells,normal_loo_hits,normal_loo_n,exploratory_auc
+span_1_1000,1–1000 Hz 极化跨度,polarization,8,8,7,7,1,17,1.0
+LF_slope,低频斜率,support,8,8,7,7,1,17,1.0
+R0_cross,欧姆阻抗 R0,support,8,8,7,7,0,17,1.0
+Rarc,Rct 相关等效弧阻 Rarc,support,5,5,5,5,1,11,1.0
+span_10_1000,10–1000 Hz 极化跨度,support,8,8,7,7,1,17,0.9852941176470589
+P_0.1Hz,0.1 Hz 总极化,polarization,8,8,7,7,1,17,0.9632352941176471
+arc_peak,中频弧峰高,shape,8,3,7,3,1,17,0.8602941176470589
+phase_1Hz,1 Hz 相位,shape,8,2,7,2,1,17,0.8602941176470589
+minusIm_0.1Hz,0.1 Hz 负虚部,shape,8,0,7,0,1,17,0.39705882352941174

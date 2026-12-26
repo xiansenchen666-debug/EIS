@@ -1,0 +1,31 @@
+构建与验证记录：2026-10-14
+
+工程：D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\N32L406.uvprojx
+目标：Release；芯片：N32L406CB；工具链：ARMCLANG 6.16
+结果：成功，0 Error(s)，0 Warning(s)，耗时3秒。
+Code=75028，RO-data=12336，RW-data=2368，ZI-data=20688（单位字节）。
+未压缩Code+RO+RW=89732字节，约87.63 KiB。
+链接器ROM（含RW初值压缩）=89060字节；BIN含尾部对齐=89064字节。
+RAM=23056字节（22.52 KiB），相对24 KiB容量余1520字节；此值已含工程预留栈，非板上峰值测量。
+正常老化基线：lp_baseline，地址0x0801347c，RO段，6528字节。
+分步拟合持久工作区236字节；每通道结果152字节；回放复用原EIS相位缓存1404字节。
+
+产物：
+D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\Objects\BMSCube_N32L406.axf（640996字节）
+D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\BMSCube_N32L406.bin（89064字节）
+D:\EIS_Code\Code\tools\release_plating\EIS_Upper_PC.exe（44334533字节，V1.5.13）
+
+验证：
+实际C算法和MCU服务以MSVC /W4 /WX /O2编译执行，固件测试17项通过。
+包括：真实样本回放、C服务与上位机解码一致、BOL/范围/拟合质量、频段裁剪、重复/缺失频点、忙/乱序/超时、中止、实测资格限制。
+实际CUD接收函数验证0～63字节短回放请求均被拒绝；64字节完整请求通过，覆盖0x10和0x17两种写操作。
+上位机测试28项通过，包括分帧上传、错误完成应答后取消、无连接/非法SOH、TXT/XLSX/CSV读取。
+另读取实际深理工TXT、XLS、XLSX文件，各获得49个有效频点。
+打包EXE启动/日志自检退出码0；未打开串口。
+浏览器界面确认导入46931样本49点，剔除频段外31点，未连接MCU时发送按钮禁用。
+界面截图：host_import.jpg。
+算法数据回放：206条中大频谱训练；11颗深理工电芯18个可比较老化状态触发；BOL0/3触发；正常留一校准1/17触发。
+
+测试日志：firmware_tests.log、host_tests.log、keil_build.log。
+主报告：validation_report.html。原始数据和基线生成过程见上级README.txt。
+没有烧录，没有验证真实UART连线、MCU执行耗时、硬件栈峰值或实测电芯识别性能。

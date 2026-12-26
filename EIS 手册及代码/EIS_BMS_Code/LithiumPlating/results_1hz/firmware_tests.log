@@ -1,0 +1,12 @@
+PASS: AFE AUTO_BAL, adjacent masks, pause/resume, stop, invalid masks and write failures
+PASS: all eligible cells, round refresh, charge/idle, protection and EIS interlocks
+PASS: quiet sampling, raw/quiet diagnostics, overvoltage and failure interlocks
+PASS: captured frame, both status bits, cell count, CRC, address, length, and device order
+PASS: captured frame, both status bits, cell count, CRC, address, length, and device order
+PASS: sample and resume at 200 ms, no early SPI/duplicate reads, EIS/offline/failure interlocks and tick wrap
+PASS: all voltage publishers yield while balancing settles; errors and real overvoltage remain visible
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 4.692s
+
+OK

@@ -1,0 +1,136 @@
+"""Generate four-frequency Flash data from the frozen SYSU raw snapshot only."""
+import csv
+import hashlib
+import json
+import math
+from pathlib import Path
+from statistics import median, mean
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / 'results_fourfreq'
+SSP = ROOT.parent / 'CubeCommon/L3_SSP'
+FREQUENCIES = (1., 10., 100., 1000.)
+FEATURES = ('Re1', 'Re10', 'Re100', 'Re1000', 'Im1', 'Im10', 'Im100', 'Im1000')
+NOISE_FLOOR_MOHM = .05  # Engineering floor, not an instrument specification.
+PERCENT_SCALE_FLOOR_MOHM = .5  # Avoid division by nearly zero imaginary values.
+
+def features(points):
+    grouped = {}
+    for f, r, i, *_ in points:
+        if not all(math.isfinite(x) for x in (f, r, i)) or f <= 0:
+            raise ValueError('Nonfinite raw source point')
+        grouped.setdefault(f, []).append((r, i))
+    freqs = sorted(grouped)
+    values = {f: (median(p[0] for p in grouped[f]), median(p[1] for p in grouped[f])) for f in freqs}
+    out = []
+    for component in (0, 1):
+        for target in FREQUENCIES:
+            lower = [f for f in freqs if f <= target]
+            upper = [f for f in freqs if f >= target]
+            if not lower or not upper: raise ValueError(f'Missing frequency coverage: {target}')
+            lo, hi = lower[-1], upper[0]
+            v = values[lo][component]
+            if hi != lo: v += (values[hi][component] - v) * math.log(target / lo) / math.log(hi / lo)
+            out.append(1000 * v)
+    return out
+
+def q95(values):
+    if not values: return NOISE_FLOOR_MOHM
+    values = sorted(values); pos = .95 * (len(values) - 1); a = int(pos)
+    v = values[a] if a + 1 == len(values) else values[a] + (pos - a) * (values[a + 1] - values[a])
+    return max(NOISE_FLOOR_MOHM, v)
+
+def csvsave(name, rows):
+    if not rows: return
+    with (OUT / name).open('w', encoding='utf-8-sig', newline='') as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader(); writer.writerows(rows)
+
+def generate():
+    OUT.mkdir(exist_ok=True)
+    source = ROOT / 'data/sysu_spectra.json'
+    spectra = json.loads(source.read_text('utf-8'))
+    if any(s['site'] != 'SYSU' for s in spectra): raise ValueError('Only SYSU may enter the generator')
+    cells = {c: i + 1 for i, c in enumerate(sorted({s['cell'] for s in spectra}))}
+    raw, groups = [], {}
+    for index, s in enumerate(spectra):
+        values = features(s['points'])
+        known = s['soh'] is not None and math.isfinite(s['soh'])
+        raw.append(dict(index=index, source=s['path'], source_sha256=s['sha256'], cell=s['cell'],
+            cell_id=cells[s['cell']], T=s['T'], soc=s['soc'], soh=s['soh'],
+            used_for_normal_aging=known, values_mohm=values, original_points=len(s['points'])))
+        if known: groups.setdefault((s['T'], s['soc'], s['soh'], s['cell']), []).append(values)
+    means = {key: [mean(v[f] for v in vals) for f in range(8)] for key, vals in groups.items()}
+    nodes, profiles, calibration = [], [], []
+    for temp, soc in sorted({k[:2] for k in groups}):
+        first = len(nodes)
+        shs = sorted({k[2] for k in groups if k[:2] == (temp, soc)})
+        noise, repeat_pairs = [], []
+        for f in range(8):
+            diffs = []
+            for key, vals in groups.items():
+                if key[:2] == (temp, soc):
+                    diffs.extend(abs(v[f] - w[f]) for i, v in enumerate(vals) for w in vals[i + 1:])
+            noise.append(q95(diffs)); repeat_pairs.append(len(diffs))
+        for soh in shs:
+            vals = [v for k, v in means.items() if k[:3] == (temp, soc, soh)]
+            nodes.append(dict(T=temp, soc=soc, soh=soh, n_cells=len(vals),
+                center=[median(v[f] for v in vals) for f in range(8)],
+                low=[min(v[f] for v in vals) for f in range(8)],
+                high=[max(v[f] for v in vals) for f in range(8)]))
+            # Descriptive held-out checks; never used to tune against SUSTECH.
+            for key, own in means.items():
+                if key[:3] != (temp, soc, soh): continue
+                others = [v for k, v in means.items() if k[:3] == key[:3] and k[3] != key[3]]
+                if not others: continue
+                for f, name in enumerate(FEATURES):
+                    lo = min(v[f] for v in others) - noise[f]
+                    hi = max(v[f] for v in others) + noise[f]
+                    calibration.append(dict(cell=key[3], T=temp, soc=soc, soh=soh, feature=name,
+                        observed=own[f], heldout_lower=lo, heldout_upper=hi, outside=own[f] < lo or own[f] > hi))
+        profiles.append(dict(T=temp, soc=soc, first=first, count=len(shs), noise=noise, repeat_pairs=repeat_pairs))
+    f32 = lambda x: f'{float(x):.9g}' + ('' if any(c in f'{float(x):.9g}' for c in '.e') else '.0') + 'f'
+    vector = lambda v: '{' + ','.join(f32(x) for x in v) + '}'
+    digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    text = f"""/* Generated by generate_multifrequency_reference.py; SHA256 {digest}.
+ * All {len(raw)} SYSU spectra: four Re/Im features in mOhm, binary64.
+ * Same-frequency rows: median; target-frequency extraction: log interpolation.
+ * Original rows/paths: LithiumPlating/data/sysu_spectra.json.
+ * Unknown SOH records stored but excluded. No SUSTECH data used.
+ * Order: Re1,Re10,Re100,Re1000,Im1,Im10,Im100,Im1000. */
+#ifndef SSP_LITHIUM_PLATING_RAW_DATA_H
+#define SSP_LITHIUM_PLATING_RAW_DATA_H
+#define LP_RAW_SPECTRUM_COUNT {len(raw)}u
+#define LP_RAW_KNOWN_SOH_COUNT {sum(r['used_for_normal_aging'] for r in raw)}u
+#define LP_NORMAL_NODE_COUNT {len(nodes)}u
+#define LP_NORMAL_PROFILE_COUNT {len(profiles)}u
+#define LP_NOISE_FLOOR_MOHM {f32(NOISE_FLOOR_MOHM)}
+#define LP_PERCENT_SCALE_FLOOR_MOHM {f32(PERCENT_SCALE_FLOOR_MOHM)}
+typedef struct {{ double value[8]; float temperature,soc,soh; uint16_t cell; uint8_t has_soh,reserved; }} LP_RawSpectrum;
+typedef struct {{ float soh,center[8],low[8],high[8]; uint8_t cells,reserved[3]; }} LP_NormalNode;
+typedef struct {{ float temperature,soc,noise[8]; uint16_t first; uint8_t count,reserved; }} LP_NormalProfile;
+static const LP_RawSpectrum lp_raw_spectra[LP_RAW_SPECTRUM_COUNT]={{
+"""
+    for r in raw:
+        text += '{{' + ','.join(float(x).hex() for x in r['values_mohm']) + '},'
+        text += ','.join(f32(x) for x in (r['T'], r['soc'], r['soh'] or 0))
+        text += f",{r['cell_id']}u,{int(r['used_for_normal_aging'])}u,0u" + '},\n'
+    text += '};\nstatic const LP_NormalNode lp_normal_nodes[LP_NORMAL_NODE_COUNT]={\n'
+    for n in nodes:
+        text += '{' + ','.join([f32(n['soh']), vector(n['center']), vector(n['low']), vector(n['high']), f"{n['n_cells']}u", '{0u,0u,0u}']) + '},\n'
+    text += '};\nstatic const LP_NormalProfile lp_normal_profiles[LP_NORMAL_PROFILE_COUNT]={\n'
+    for p in profiles:
+        text += '{' + ','.join([f32(p['T']), f32(p['soc']), vector(p['noise']), f"{p['first']}u", f"{p['count']}u", '0u']) + '},\n'
+    text += '};\n#endif\n'
+    (SSP / 'SSP_LITHIUM_PLATING_RAW_DATA.h').write_text(text, 'utf-8')
+    (OUT / 'raw_inventory.json').write_text(json.dumps(raw, ensure_ascii=False, indent=2), 'utf-8')
+    (OUT / 'baseline.json').write_text(json.dumps(dict(source_sha256=digest, nodes=nodes,
+        profiles=profiles, feature_order=FEATURES, raw_count=len(raw), normal_spectra=sum(r['used_for_normal_aging'] for r in raw),
+        normal_cells=len({r['cell'] for r in raw if r['used_for_normal_aging']})), ensure_ascii=False, indent=2), 'utf-8')
+    csvsave('normal_heldout_cell_checks.csv', calibration)
+    csvsave('all_sysu_four_frequency.csv', [{**{k: r[k] for k in ['index','source','cell','T','soc','soh','used_for_normal_aging']},
+                                          **dict(zip(FEATURES, r['values_mohm']))} for r in raw])
+    print(f'Generated {len(raw)} spectra, {len(nodes)} baseline nodes, {len(profiles)} T/SOC profiles.')
+
+if __name__ == '__main__':
+    generate()

@@ -1,0 +1,10 @@
+{
+  "training_spectra": 206,
+  "training_cells": 17,
+  "conditions": 12,
+  "followup_aged_states": 8,
+  "followup_aged_hits": 3,
+  "normal_bol_flags": 0,
+  "followup_hit_cells": 3,
+  "normal_loo_warning": "LOO用于阈值校准，不能作为独立特异度；没有跨校正常老化阴性验证集。"
+}

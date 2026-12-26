@@ -1,0 +1,16 @@
+{
+  "skill_profiles": {
+    "build-keil": {
+      "default": {
+        "project": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\N32L406\\project\\N32L406.uvprojx",
+        "target": "Release",
+        "uv4": "C:\\Keil_v5\\UV4\\UV4.exe",
+        "artifact_path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\N32L406\\project\\Objects\\BMSCube_N32L406.axf",
+        "artifact_kind": "elf",
+        "target_mcu": "N32L406CB",
+        "toolchain": "ARMCLANG",
+        "updated_at": "2026-11-06T04:02:09.404970+00:00"
+      }
+    }
+  }
+}

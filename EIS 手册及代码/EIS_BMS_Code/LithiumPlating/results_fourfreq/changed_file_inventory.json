@@ -1,0 +1,74 @@
+[
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\CubeCommon\\L3_SSP\\SSP_PLATING_Z1.c",
+    "before_sha256": "4224ddb0fc464c71d0d915a68b3460686cc4db3c27d1857891a3d86336d40389",
+    "after_sha256": "10d3f97108e406d615a5691d3e756d81fb011ca0d9e03af81247690542ade2ca",
+    "bytes": 11026
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\CubeCommon\\L3_SSP\\SSP_PLATING_Z1.h",
+    "before_sha256": "74a7c60693d9f5c6fc0cf9e00a0c422607203a16497863e124495b6cfecd3968",
+    "after_sha256": "8b3db7183f92487028b36be2593b9f7d8fd36bd51bac5277285b0f2427e4d202",
+    "bytes": 2891
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\CubeCommon\\L3_SSP\\SSP_LITHIUM_PLATING_RAW_DATA.h",
+    "before_sha256": "ed62ea967154bf77dc107ec6f8dc6e273e43cbdc111151e856a3a0cdf335af0c",
+    "after_sha256": "8035a1ec89be8416404e931c06b7249313aca4a7e5787fe6c5b08f5a02987726",
+    "bytes": 66264
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\CubeCommon\\L3_SSP\\SSP_LITHIUM_PLATING_SERVICE.c",
+    "before_sha256": "6cc916f66d916f64a8450eb13255c127e2b1812b8213892d7fd241b980d5b64e",
+    "after_sha256": "331db1c16a6fa5380c95d095a68f28abc044033b59afd73a1af5b1f9b35b8345",
+    "bytes": 9428
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\CubeCommon\\L3_SSP\\SSP_LITHIUM_PLATING_SERVICE.h",
+    "before_sha256": "43b49b10ea84a43153ef32fcf5256612a2f7186cb2086f28d0a9d5b1c1a5ef45",
+    "after_sha256": "524685e88222f7496d9503c6eafdd4e595d968f8d349a51db659b798d1a1c084",
+    "bytes": 1758
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\LithiumPlating\\generate_raw_reference.py",
+    "before_sha256": "e45ea820df1091abbab62e5a1e29925fe30b33eb42e609c8e45d334f25736ac1",
+    "after_sha256": "6037fc3e67efe8c0832357631a4facba8e8fa258f17b9d51fab08cdfbd620053",
+    "bytes": 166
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\LithiumPlating\\native_build.py",
+    "before_sha256": "1debab3ba8cd1e983b69988337a3d1f34be4eb1aabfcb5eb0cfd8a9cd03d15d4",
+    "after_sha256": "36e04653eebffbd44051a4cf44de96802422240dda754c322fc47e862dc7703d",
+    "bytes": 1931
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\LithiumPlating\\validate_z1.py",
+    "before_sha256": "f4de3b8a1dae25b7b3068aa4470f91997a0079dd5c3ac4f474e331bff12d0718",
+    "after_sha256": "3f570fa9b60aef2ba6e9626fec89546790cbb21d8fcd1ccffa3627164ab1b3d1",
+    "bytes": 149
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\LithiumPlating\\README.txt",
+    "before_sha256": "4ba90ddd643b8a0684331ee80144e4dadeb4fd4f451f83e10f6238d0c70516d0",
+    "after_sha256": "87ef18cb27e555aa0b31dcec832365b2874e57513ec97a367e5fb4ec9b2ad6ff",
+    "bytes": 5745
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\LithiumPlating\\data\\sysu_spectra.json",
+    "before_sha256": "32c1f11d367f6c44ee006514e258cfe1dc945310298a61efc3b0143e748459a9",
+    "after_sha256": "9be4ff5e4678cb3e52709ab214fb70bd7c83db3a184c1abf3fa81040224ae9bb",
+    "bytes": 763293
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\EIS_BMS_Code\\tests\\test_plating_z1.py",
+    "before_sha256": "0fc0cb7daca91b7ff37d93bc8c5668b8b0ccd21893009ca73077d558c2ba68f0",
+    "after_sha256": "abac828efcd9a509b7d115ddf6ca40682c69dbcbb928a5f7a9000dd41a36bdb2",
+    "bytes": 13784
+  },
+  {
+    "path": "D:\\EIS_Code\\Code\\tools\\plating_protocol.py",
+    "before_sha256": "ad7e4ef95b7ce0251e8fdc2ab95313dbb1b7e7444dbbd7c92cee37c933fd2043",
+    "after_sha256": "a9dba93ce85bf89013371223d4453199f006a7a03f81831cbe7d057dab6b1670",
+    "bytes": 6639
+  }
+]

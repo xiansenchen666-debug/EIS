@@ -1,0 +1,21 @@
+注意：技能脚本未正确识别此ARMCLANG map格式，下面0B/128MB输出无效。已改用链接器Totals和符号表核对，真实结果见memory_verified.json。
+
+
+📊 内存分析报告（来源: D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\Listings\BMSCube_N32L406.map）：
+
+  Flash 使用: 0 B
+  RAM   使用: 0 B
+
+  Top 12 符号:
+    0x08015388                                  128.08 MB
+    0x08015305                                  128.08 MB
+    0x0801505c                                  128.08 MB
+    0x08014d58                                  128.08 MB
+    0x080135b8                                  128.07 MB
+    0x08011fa7                                  128.07 MB
+    0x08011bd8                                  128.07 MB
+    0x08011afc                                  128.07 MB
+    0x08011ae6                                  128.07 MB
+    0x08011ad8                                  128.07 MB
+    0x080118c8                                  128.07 MB
+    0x08011644                                  128.07 MB

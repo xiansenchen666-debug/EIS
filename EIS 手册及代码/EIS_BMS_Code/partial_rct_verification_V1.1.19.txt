@@ -1,0 +1,37 @@
+Partial-target EIS + Rct verification, 2026-11-05
+Firmware V1.1.19; host V1.5.31; live model 0x0306; detail v3/124 bytes.
+
+Build: SUCCESS, Release, N32L406CB, ARMCLANG, 5 seconds, 0 errors / 0 warnings.
+Project: D:\EIS_Code\Code/EIS_BMS_Code/N32L406/project/N32L406.uvprojx
+Code=72148 RO-data=29612 RW-data=2368 ZI-data=21912 bytes.
+Flash=104128 bytes; RAM=24280 bytes.
+AXF: D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\Objects\BMSCube_N32L406.axf (662512 bytes)
+BIN: D:\EIS_Code\Code\EIS_BMS_Code\N32L406\project\BMSCube_N32L406_V1.1.19.bin (103456 bytes)
+Host EXE: D:\EIS_Code\Code\tools\release\EIS_Upper_PC_V1.5.31.exe (44306081 bytes)
+Build log: D:\EIS_Code\Code/tmp/partial_rct_keil_final.log
+
+Verification:
+- Actual C algorithm/service: 26 tests passed, including independent single points,
+  nearby 98 Hz, two-endpoint Rct, signed subtraction, missing target vs bad spectrum,
+  incomplete per-channel data, no stale Rct after reset, accumulated manual points,
+  closest frequency selection, repeated point updates, legacy replay.
+- Host summary/replay/transport: 24 tests passed (8 summary + 16 transport tests).
+- EIS pending-start/balance-settle: 2 tests passed.
+- JavaScript display checks passed, including partial counts, actual frequencies,
+  missing targets, independent Rct status, stale/disconnected data, legacy display.
+- Packaged HTML/JS match source bytes; embedded Python contains V1.5.31.
+- Generated firmware BIN contains V1.1.19.
+
+Behavior:
+- Single/few/full spectrum points accepted; no live full-spectrum requirement.
+- Independent nearest measured target within +/-20% of 1/10/100 Hz.
+- Missing targets are shown as no data, never silently treated as normal.
+- Rct = real(near 1 Hz) - real(near 100 Hz), mOhm. Both endpoints required.
+- Existing peer median/MAD reference rule retained; Rct is a separate comparison,
+  not a fourth frequency vote or a calibrated lithium plating severity score.
+- New sweep/clear/stop/reset defines acquisition boundaries. Manual single points
+  share the current batch; order, repetition or a 10-second gap no longer clears it.
+- Previous replay workflow is retained and decoded using its 88-byte prefix.
+
+Delivery: compiled and packaged only; device was not flashed and running host
+was not replaced. Hardware verification remains pending deployment.

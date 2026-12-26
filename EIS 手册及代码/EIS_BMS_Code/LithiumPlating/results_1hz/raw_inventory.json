@@ -1,0 +1,4894 @@
+[
+  {
+    "index": 0,
+    "source": "中山大学\\#8#10#11板原始数据\\0529-#8\\Spare-5_1_45.0_50_20260529142024.csv",
+    "cell": "Spare-5",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.0189250074326992
+      ],
+      [
+        1.0,
+        0.0190220009535551
+      ],
+      [
+        1.0,
+        0.0188615284860134
+      ],
+      [
+        1.0,
+        0.0188788082450628
+      ],
+      [
+        1.0,
+        0.0189309660345315
+      ],
+      [
+        1.0,
+        0.0188261196017265
+      ],
+      [
+        1.0,
+        0.0188895333558321
+      ],
+      [
+        1.0,
+        0.0189119968563318
+      ],
+      [
+        1.0,
+        0.0189941152930259
+      ],
+      [
+        1.0,
+        0.0190213676542043
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 1,
+    "source": "中山大学\\#8#10#11板原始数据\\0529-#8\\Spare-5_1_45.0_50_20260529154312.csv",
+    "cell": "Spare-5",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.0187718160450458
+      ],
+      [
+        1.0,
+        0.0190481282770633
+      ],
+      [
+        1.0,
+        0.0190384350717067
+      ],
+      [
+        1.0,
+        0.0188702549785375
+      ],
+      [
+        1.0,
+        0.0191433802247047
+      ],
+      [
+        1.0,
+        0.0190698001533746
+      ],
+      [
+        1.0,
+        0.0190659817308187
+      ],
+      [
+        1.0,
+        0.0190296657383441
+      ],
+      [
+        1.0,
+        0.0192325953394174
+      ],
+      [
+        1.0,
+        0.0190483406186103
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 2,
+    "source": "中山大学\\#8#10#11板原始数据\\0601-#8\\Spare-4_4_45.0_50_20260602162110.csv",
+    "cell": "Spare-4",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.0181617178022861
+      ],
+      [
+        1.0,
+        0.0183950308710336
+      ],
+      [
+        1.0,
+        0.0184377934783697
+      ],
+      [
+        1.0,
+        0.0184560995548963
+      ],
+      [
+        1.0,
+        0.0182679090648889
+      ],
+      [
+        1.0,
+        0.0184312164783477
+      ],
+      [
+        1.0,
+        0.0184294842183589
+      ],
+      [
+        1.0,
+        0.0181236993521451
+      ],
+      [
+        1.0,
+        0.0181947685778141
+      ],
+      [
+        1.0,
+        0.0181368105113506
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 3,
+    "source": "中山大学\\#8#10#11板原始数据\\0601-#8\\Spare-5_1_45.0_50_20260602173018.csv",
+    "cell": "Spare-5",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.0163232870399951
+      ],
+      [
+        1.0,
+        0.0190903525799512
+      ],
+      [
+        1.0,
+        0.0194292813539505
+      ],
+      [
+        1.0,
+        0.0157321020960807
+      ],
+      [
+        1.0,
+        0.0190410688519477
+      ],
+      [
+        1.0,
+        0.0154534466564655
+      ],
+      [
+        1.0,
+        0.0168509539216756
+      ],
+      [
+        1.0,
+        0.0165400449186563
+      ],
+      [
+        1.0,
+        0.0156272128224372
+      ],
+      [
+        1.0,
+        0.0197250507771968
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 4,
+    "source": "中山大学\\#8#10#11板原始数据\\0604-#11\\Spare-5_1_25.0_50_20260604103300.csv",
+    "cell": "Spare-5",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.1892189532518386
+      ],
+      [
+        1.0,
+        0.1911554187536239
+      ],
+      [
+        1.0,
+        0.393513560295105
+      ],
+      [
+        1.0,
+        -0.1257249861955642
+      ],
+      [
+        1.0,
+        -0.2899743318557739
+      ],
+      [
+        1.0,
+        0.9263600707054138
+      ],
+      [
+        1.0,
+        -0.7397024631500244
+      ],
+      [
+        1.0,
+        0.2441262304782867
+      ],
+      [
+        1.0,
+        -0.0313218533992767
+      ],
+      [
+        1.0,
+        -0.1901312619447708
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 5,
+    "source": "中山大学\\#8#10#11板原始数据\\0604-#11\\Spare-5_1_25.0_50_20260604123515.csv",
+    "cell": "Spare-5",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.0343361757695674
+      ],
+      [
+        1.0,
+        0.036802414804697
+      ],
+      [
+        1.0,
+        0.0372440107166767
+      ],
+      [
+        1.0,
+        0.0372411422431468
+      ],
+      [
+        1.0,
+        0.0366361327469348
+      ],
+      [
+        1.0,
+        0.0376152619719505
+      ],
+      [
+        1.0,
+        0.0367556661367416
+      ],
+      [
+        1.0,
+        0.0370520502328872
+      ],
+      [
+        1.0,
+        0.0387614965438842
+      ],
+      [
+        1.0,
+        0.03871800750494
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 6,
+    "source": "中山大学\\#8#10#11板原始数据\\0604-#11\\Spare-5_1_45.0_50_20260604114626.csv",
+    "cell": "Spare-5",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 180,
+    "saved_points": [
+      [
+        1.0,
+        0.0205525569617748
+      ],
+      [
+        1.0,
+        0.0203790850937366
+      ],
+      [
+        1.0,
+        0.0204785875976085
+      ],
+      [
+        1.0,
+        0.0204523652791976
+      ],
+      [
+        1.0,
+        0.0207409970462322
+      ],
+      [
+        1.0,
+        0.0206476524472236
+      ],
+      [
+        1.0,
+        0.0207505393773317
+      ],
+      [
+        1.0,
+        0.0204425156116485
+      ],
+      [
+        1.0,
+        0.0208839811384677
+      ],
+      [
+        1.0,
+        0.0208161901682615
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 7,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_15.0_0_20260618154036.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0502722561359405
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 8,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_15.0_100_20260618190815.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0434063076972961
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 9,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_15.0_10_20260618160505.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 17,
+    "saved_points": [
+      [
+        1.0,
+        0.0470056049525737
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 10,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_15.0_30_20260618163644.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0436483360826969
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 11,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_15.0_50_20260618171208.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0423516891896724
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 12,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_15.0_70_20260618174325.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0418628677725791
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 13,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_25.0_0_20260616162217.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.036980353295803
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 14,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_25.0_100_20260616194349.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0277923494577407
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 15,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_25.0_10_20260616164706.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0321263149380683
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 16,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_25.0_30_20260616171812.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0289377141743898
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 17,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_25.0_50_20260616175017.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0277781728655099
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 18,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_25.0_70_20260616182437.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0272602308541536
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 19,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_35.0_0_20260622184728.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0297069028019905
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 20,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_35.0_100_20260622215658.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0215878672897815
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 21,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_35.0_10_20260622190759.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0253811981528997
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 22,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_35.0_30_20260622194139.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0225095394998788
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 23,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_35.0_50_20260622201638.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 17,
+    "saved_points": [
+      [
+        1.0,
+        0.021728292107582
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 24,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_35.0_70_20260622204908.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.021118976175785
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 25,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_45.0_0_20260622232921.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0254172664135694
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 26,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_45.0_100_20260623025848.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0179784968495368
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 27,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_45.0_10_20260622235509.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0215914268046617
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 28,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_45.0_30_20260623003311.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0191345065832138
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 29,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_45.0_50_20260623011111.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0184038933366537
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 30,
+    "source": "中山大学\\原始数据_0624\\自动化测试\\Spare-1_1_45.0_70_20260623014913.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0179393365979194
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 31,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_15.0_0_20260607124546.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.050837874
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 32,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_15.0_100_20260607172623.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.043774597
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 33,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_15.0_10_20260607130412.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.04777475
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 34,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_15.0_30_20260607133510.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.04480227
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 35,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_15.0_50_20260609010747.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.04436943
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 36,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_15.0_70_20260607160538.csv",
+    "cell": "Spare-1",
+    "T": 15.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.042595483
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 37,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_25.0_0_20260607074404.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.03865345
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 38,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_25.0_100_20260607105330.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.029331129
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 39,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_25.0_10_20260607080249.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.03288505
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 40,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_25.0_30_20260607083756.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.0303698
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 41,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_25.0_50_20260607091306.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.029595083
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 42,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_25.0_70_20260607094315.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.028588267
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 43,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_35.0_0_20260611041220.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.031319685
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 44,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_35.0_100_20260611071339.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.02288781
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 45,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_35.0_10_20260611043139.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.027002426
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 46,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_35.0_30_20260611050501.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.024469128
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 47,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_35.0_50_20260611053610.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.023428483
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 48,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_35.0_70_20260611060718.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.023064284
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 49,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_45.0_0_20260611084332.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.026937816
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 50,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_45.0_100_20260611120857.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.019212155
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 51,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_45.0_10_20260611090918.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.022668881
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 52,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_45.0_30_20260611094706.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.020281587
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 53,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_45.0_50_20260611102411.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.019599156
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 54,
+    "source": "中山大学\\自动化测试-新仪器\\Spare-1_1_45.0_70_20260611110202.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.019133585
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 55,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_15.0_0_20260516020829.csv",
+    "cell": "Spare-2",
+    "T": 15.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0433258153498172
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 56,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_15.0_100_20260516045959.csv",
+    "cell": "Spare-2",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0522503107786178
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 57,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_15.0_10_20260516022252.csv",
+    "cell": "Spare-2",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0513470284640789
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 58,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_15.0_30_20260516024808.csv",
+    "cell": "Spare-2",
+    "T": 15.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.046774435788393
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 59,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_15.0_50_20260516031322.csv",
+    "cell": "Spare-2",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0481826215982437
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 60,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_15.0_70_20260516033837.csv",
+    "cell": "Spare-2",
+    "T": 15.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0454234890639781
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 61,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_25.0_0_20260515215456.csv",
+    "cell": "Spare-2",
+    "T": 25.0,
+    "soc": 0.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0322077721357345
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 62,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_25.0_100_20260516003856.csv",
+    "cell": "Spare-2",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0296039842069149
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 63,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_25.0_10_20260515221000.csv",
+    "cell": "Spare-2",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0307251010090112
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 64,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_25.0_30_20260515223636.csv",
+    "cell": "Spare-2",
+    "T": 25.0,
+    "soc": 30.0,
+    "soh": null,
+    "original_points": 17,
+    "saved_points": [
+      [
+        1.0,
+        0.0290174521505832
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 65,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_25.0_50_20260515230311.csv",
+    "cell": "Spare-2",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0277528334408998
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 66,
+    "source": "中山大学\\自动化测试EIS数据-第一批\\Spare-2_2_25.0_70_20260515232947.csv",
+    "cell": "Spare-2",
+    "T": 25.0,
+    "soc": 70.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.0276994705200195
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 67,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_15.0_100_20260902023109.csv",
+    "cell": "B01",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.053939935
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 68,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_15.0_10_20260901192210.csv",
+    "cell": "B01",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.061430823
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 69,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_15.0_50_20260901225125.csv",
+    "cell": "B01",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.056945235
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 70,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_25.0_100_20260902033824.csv",
+    "cell": "B01",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.04733249
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 71,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_25.0_10_20260901202922.csv",
+    "cell": "B01",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05149513
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 72,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_25.0_50_20260901235342.csv",
+    "cell": "B01",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.04705674
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 73,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_35.0_100_20260902032056.csv",
+    "cell": "B01",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.038163904
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 74,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_35.0_10_20260901201154.csv",
+    "cell": "B01",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.041425165
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 75,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_35.0_50_20260901234115.csv",
+    "cell": "B01",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03670555
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 76,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_45.0_100_20260902030829.csv",
+    "cell": "B01",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.029804017
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 77,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_45.0_10_20260901195927.csv",
+    "cell": "B01",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03332475
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 78,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B01_5_45.0_50_20260901232847.csv",
+    "cell": "B01",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.029086804
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 79,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_15.0_100_20260911020455.csv",
+    "cell": "B02",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.054851633
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 80,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_15.0_10_20260908181206.csv",
+    "cell": "B02",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.061636247
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 81,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_15.0_50_20260910222525.csv",
+    "cell": "B02",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05261362
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 82,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_25.0_100_20260911012133.csv",
+    "cell": "B02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.037833996
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 83,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_25.0_10_20260910180732.csv",
+    "cell": "B02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.042605493
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 84,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_25.0_50_20260910215633.csv",
+    "cell": "B02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.035990044
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 85,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_35.0_100_20260911022850.csv",
+    "cell": "B02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.028522639
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 86,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_35.0_10_20260910193329.csv",
+    "cell": "B02",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03236599
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 87,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_35.0_50_20260910224920.csv",
+    "cell": "B02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.028456958
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 88,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_45.0_100_20260911024048.csv",
+    "cell": "B02",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.02311509
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 89,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_45.0_10_20260910194527.csv",
+    "cell": "B02",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.026434185
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 90,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B02_6_45.0_50_20260910230118.csv",
+    "cell": "B02",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.023237957
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 91,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_15.0_100_20260903021820.csv",
+    "cell": "B03",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.053708307
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 92,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_15.0_10_20260902190915.csv",
+    "cell": "B03",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05991673
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 93,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_15.0_50_20260902223843.csv",
+    "cell": "B03",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.053420782
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 94,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_25.0_100_20260903023115.csv",
+    "cell": "B03",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.038616266
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 95,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_25.0_10_20260902192152.csv",
+    "cell": "B03",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.04442612
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 96,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_25.0_50_20260902225111.csv",
+    "cell": "B03",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03808056
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 97,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_35.0_100_20260903030931.csv",
+    "cell": "B03",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.028872881
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 98,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_35.0_10_20260902195956.csv",
+    "cell": "B03",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.033544566
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 99,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_35.0_50_20260902232836.csv",
+    "cell": "B03",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.02876277
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 100,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_45.0_100_20260903025653.csv",
+    "cell": "B03",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.023194944
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 101,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_45.0_10_20260902194706.csv",
+    "cell": "B03",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.02700432
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 102,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\B03_5_45.0_50_20260902231611.csv",
+    "cell": "B03",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 95,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.023517994
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 103,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_15.0_100_20260904012415.csv",
+    "cell": "C01",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.053692523
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 104,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_15.0_10_20260903185311.csv",
+    "cell": "C01",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05822011
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 105,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_15.0_50_20260903220359.csv",
+    "cell": "C01",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05398018
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 106,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_25.0_100_20260904013643.csv",
+    "cell": "C01",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.04407855
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 107,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_25.0_10_20260903190543.csv",
+    "cell": "C01",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.047876876
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 108,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_25.0_50_20260903221627.csv",
+    "cell": "C01",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.043239594
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 109,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_35.0_100_20260904021412.csv",
+    "cell": "C01",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.033572957
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 110,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_35.0_10_20260903194318.csv",
+    "cell": "C01",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03661095
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 111,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_35.0_50_20260903225356.csv",
+    "cell": "C01",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.032807805
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 112,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_45.0_100_20260904020144.csv",
+    "cell": "C01",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.026521236
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 113,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_45.0_10_20260903193047.csv",
+    "cell": "C01",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.029876491
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 114,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C01_8_45.0_50_20260903224124.csv",
+    "cell": "C01",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.026425019
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 115,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_15.0_100_20260904010307.csv",
+    "cell": "C02",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.052510347
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 116,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_15.0_10_20260903183836.csv",
+    "cell": "C02",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.060752604
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 117,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_15.0_50_20260903214536.csv",
+    "cell": "C02",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05247152
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 118,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_25.0_100_20260904011638.csv",
+    "cell": "C02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.038200952
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 119,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_25.0_10_20260903185113.csv",
+    "cell": "C02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.044916272
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 120,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_25.0_50_20260903215807.csv",
+    "cell": "C02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.037663344
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 121,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_35.0_100_20260904015407.csv",
+    "cell": "C02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.028701225
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 122,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_35.0_10_20260903192850.csv",
+    "cell": "C02",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.034307066
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 123,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_35.0_50_20260903223538.csv",
+    "cell": "C02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.028950434
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 124,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_45.0_100_20260904014135.csv",
+    "cell": "C02",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.023130722
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 125,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_45.0_10_20260903191618.csv",
+    "cell": "C02",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.02751162
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 126,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C02_5_45.0_50_20260903222307.csv",
+    "cell": "C02",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.023639899
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 127,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_15.0_100_20260904013840.csv",
+    "cell": "C03",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.05312529
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 128,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_15.0_10_20260903185918.csv",
+    "cell": "C03",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.060775187
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 129,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_15.0_50_20260903221235.csv",
+    "cell": "C03",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.053068817
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 130,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_25.0_100_20260904024503.csv",
+    "cell": "C03",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03857226
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 131,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_25.0_10_20260903200535.csv",
+    "cell": "C03",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.046445042
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 132,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_25.0_50_20260903231503.csv",
+    "cell": "C03",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.038139794
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 133,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_35.0_100_20260904022835.csv",
+    "cell": "C03",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.029425683
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 134,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_35.0_10_20260903194913.csv",
+    "cell": "C03",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.03562991
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 135,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_35.0_50_20260903230235.csv",
+    "cell": "C03",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.029685775
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 136,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_45.0_100_20260904021609.csv",
+    "cell": "C03",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.025182985
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 137,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_45.0_10_20260903193645.csv",
+    "cell": "C03",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.030579418
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 138,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\C03_7_45.0_50_20260903225004.csv",
+    "cell": "C03",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 90,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.025687248
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 139,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\Spare-4-TI板_4_25.0_50_20260603094053.csv",
+    "cell": "Spare-4-TI板",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.031837247
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 140,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\Spare-4-工作站_0_25.0_50_20260615.csv",
+    "cell": "Spare-4-工作站",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 61,
+    "saved_points": [
+      [
+        1.0,
+        0.0322879
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 141,
+    "source": "中山大学\\自动化测试EIS数据-第三批\\Spare-4-新设备_3_25.0_50_20260610023145.csv",
+    "cell": "Spare-4-新设备",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.029225716
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 142,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_15.0_100_20260606133609.csv",
+    "cell": "A01",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 27,
+    "saved_points": [
+      [
+        1.0,
+        0.045693085
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 143,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_15.0_50_20260606113210.csv",
+    "cell": "A01",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.047590047
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 144,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_25.0_100_20260606044416.csv",
+    "cell": "A01",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.031044567
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 145,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_25.0_50_20260606025243.csv",
+    "cell": "A01",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.03171165
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 146,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_35.0_100_20260605235130.csv",
+    "cell": "A01",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.02432987
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 147,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_35.0_50_20260606082519.csv",
+    "cell": "A01",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.023836039
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 148,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_45.0_100_20260606080439.csv",
+    "cell": "A01",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.019031033
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 149,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A01_1_45.0_50_20260606062025.csv",
+    "cell": "A01",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.019471113
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 150,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A02_3_25.0_100_20260606044651.csv",
+    "cell": "A02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.028820798
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 151,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A02_3_25.0_50_20260606025545.csv",
+    "cell": "A02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.029080335
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 152,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A02_3_35.0_100_20260606095609.csv",
+    "cell": "A02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.02212066
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 153,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A02_3_35.0_50_20260606080945.csv",
+    "cell": "A02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.022917774
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 154,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A02_3_45.0_100_20260606102615.csv",
+    "cell": "A02",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.018134313
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 155,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A02_3_45.0_50_20260606084242.csv",
+    "cell": "A02",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.018586708
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 156,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A03_2_25.0_50_20260616083705.csv",
+    "cell": "A03",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.030456463
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 157,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A03_2_35.0_50_20260616084948.csv",
+    "cell": "A03",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.022505473
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 158,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A03_2_45.0_50_20260616090231.csv",
+    "cell": "A03",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.018907407
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 159,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A03_4_25.0_100_20260612100854.csv",
+    "cell": "A03",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.030304454
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 160,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A03_4_35.0_100_20260612112146.csv",
+    "cell": "A03",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.02307056
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 161,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A03_4_45.0_100_20260612113424.csv",
+    "cell": "A03",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.018823491
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 162,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A04_3_25.0_100_20260612101124.csv",
+    "cell": "A04",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.029923366
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 163,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A04_3_25.0_50_20260610023145.csv",
+    "cell": "A04",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.029225716
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 164,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A04_3_35.0_100_20260612112427.csv",
+    "cell": "A04",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.022858465
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 165,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A04_3_35.0_50_20260610034440.csv",
+    "cell": "A04",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.022603208
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 166,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A04_3_45.0_100_20260612113705.csv",
+    "cell": "A04",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.018620918
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 167,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A04_3_45.0_50_20260610035727.csv",
+    "cell": "A04",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.018734919
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 168,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A05_2_25.0_100_20260612101356.csv",
+    "cell": "A05",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.030380694
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 169,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A05_2_25.0_50_20260610023826.csv",
+    "cell": "A05",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.030090915
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 170,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A05_2_35.0_100_20260612112705.csv",
+    "cell": "A05",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.022959912
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 171,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A05_2_35.0_50_20260610035134.csv",
+    "cell": "A05",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.02331039
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 172,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A05_2_45.0_100_20260612113943.csv",
+    "cell": "A05",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.01794924
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 173,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A05_2_45.0_50_20260610040415.csv",
+    "cell": "A05",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.01835029
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 174,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A06_4_25.0_100_20260615051143.csv",
+    "cell": "A06",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.03510932
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 175,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A06_4_25.0_50_20260615152207.csv",
+    "cell": "A06",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.025717195
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 176,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A06_4_35.0_100_20260615042911.csv",
+    "cell": "A06",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.024543438
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 177,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A06_4_35.0_50_20260615163431.csv",
+    "cell": "A06",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.024893329
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 178,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A06_4_45.0_100_20260615044140.csv",
+    "cell": "A06",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 26,
+    "saved_points": [
+      [
+        1.0,
+        0.01881327
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 179,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A06_4_45.0_50_20260615164700.csv",
+    "cell": "A06",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.019363115
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 180,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_25.0_100_20260616023229.csv",
+    "cell": "A07",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.031759497
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 181,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_25.0_100_20260616033227.csv",
+    "cell": "A07",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.030990683
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 182,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_25.0_100_20260616042803.csv",
+    "cell": "A07",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.030837063
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 183,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_25.0_50_20260616070312.csv",
+    "cell": "A07",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.029082434
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 184,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_25.0_50_20260616080342.csv",
+    "cell": "A07",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.02934277
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 185,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_25.0_50_20260616085919.csv",
+    "cell": "A07",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.030196741
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 186,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_35.0_100_20260616034459.csv",
+    "cell": "A07",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.022676367
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 187,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_35.0_100_20260616041020.csv",
+    "cell": "A07",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.022819867
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 188,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_35.0_50_20260616081620.csv",
+    "cell": "A07",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.02155667
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 189,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_35.0_50_20260616084135.csv",
+    "cell": "A07",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.022018345
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 190,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_45.0_100_20260616035728.csv",
+    "cell": "A07",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.018413872
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 191,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\A07_3_45.0_50_20260616082855.csv",
+    "cell": "A07",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 100,
+    "original_points": 28,
+    "saved_points": [
+      [
+        1.0,
+        0.017774802
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 192,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-1_1_25.0_100_20260607105330.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 23,
+    "saved_points": [
+      [
+        1.0,
+        0.029331129
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 193,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-1_1_25.0_50_20260607091306.csv",
+    "cell": "Spare-1",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 23,
+    "saved_points": [
+      [
+        1.0,
+        0.029595083
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 194,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-1_1_35.0_100_20260608151023.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 23,
+    "saved_points": [
+      [
+        1.0,
+        0.02266516
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 195,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-1_1_35.0_50_20260608133252.csv",
+    "cell": "Spare-1",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 23,
+    "saved_points": [
+      [
+        1.0,
+        0.023005791
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 196,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-1_1_45.0_100_20260608230622.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 23,
+    "saved_points": [
+      [
+        1.0,
+        0.01907568
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 197,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-1_1_45.0_50_20260608235213.csv",
+    "cell": "Spare-1",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 23,
+    "saved_points": [
+      [
+        1.0,
+        0.018911049
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 198,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_15.0_100_20260611130331.csv",
+    "cell": "Spare-5",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.044526048
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 199,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_15.0_50_20260609120833.csv",
+    "cell": "Spare-5",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.046132918
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 200,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_25.0_100_20260611123053.csv",
+    "cell": "Spare-5",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.027567279
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 201,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_25.0_50_20260609122004.csv",
+    "cell": "Spare-5",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.031889725
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 202,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_35.0_100_20260611132115.csv",
+    "cell": "Spare-5",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.021747041
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 203,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_35.0_50_20260609123113.csv",
+    "cell": "Spare-5",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.023181701
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 204,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_45.0_100_20260611133300.csv",
+    "cell": "Spare-5",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.017767776
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 205,
+    "source": "中山大学\\自动化测试EIS数据-第二批\\Spare-5_1_45.0_50_20260609124306.csv",
+    "cell": "Spare-5",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": null,
+    "original_points": 18,
+    "saved_points": [
+      [
+        1.0,
+        0.018536275
+      ]
+    ],
+    "used_for_normal_aging": false
+  },
+  {
+    "index": 206,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_15.0_100_20260922192433.csv",
+    "cell": "D02",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0564610324800014
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 207,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_15.0_10_20260922130047.csv",
+    "cell": "D02",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0591307953000068
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 208,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_15.0_50_20260922160216.csv",
+    "cell": "D02",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0553890392184257
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 209,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_100_20260922185756.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0451681055128574
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 210,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_100_20260922193607.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0448917113244533
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 211,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_100_20260922202750.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0453185141086578
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 212,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_10_20260922121036.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.047539971768856
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 213,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_10_20260922131354.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0468582175672054
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 214,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_10_20260922140507.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0470235049724578
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 215,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_50_20260922153650.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0425203703343868
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 216,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_50_20260922161349.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0433094091713428
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 217,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_25.0_50_20260922170120.csv",
+    "cell": "D02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0436935052275657
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 218,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_35.0_100_20260922194741.csv",
+    "cell": "D02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.034778106957674
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 219,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_35.0_100_20260922201048.csv",
+    "cell": "D02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0353998392820358
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 220,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_35.0_10_20260922132528.csv",
+    "cell": "D02",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.037904217839241
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 221,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_35.0_10_20260922134836.csv",
+    "cell": "D02",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0378647334873676
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 222,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_35.0_50_20260922162638.csv",
+    "cell": "D02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0343144163489341
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 223,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_35.0_50_20260922164946.csv",
+    "cell": "D02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.034054160118103
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 224,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_45.0_100_20260922195914.csv",
+    "cell": "D02",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0281295347958803
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 225,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_45.0_10_20260922133702.csv",
+    "cell": "D02",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0307361390441656
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 226,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D02_5_45.0_50_20260922163812.csv",
+    "cell": "D02",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0277605652809143
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 227,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_15.0_100_20260922193419.csv",
+    "cell": "D03",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0570022612810134
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 228,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_15.0_10_20260922125740.csv",
+    "cell": "D03",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0602442994713783
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 229,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_15.0_50_20260922160740.csv",
+    "cell": "D03",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0561903715133667
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 230,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_100_20260922190338.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0450213924050331
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 231,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_100_20260922194552.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0461724922060966
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 232,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_100_20260922203708.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0459039695560932
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 233,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_10_20260922121209.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0482697375118732
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 234,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_10_20260922130914.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0484506674110889
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 235,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_10_20260922135939.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0476348921656608
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 236,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_50_20260922154121.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0434898100793361
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 237,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_50_20260922161914.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0438581369817256
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 238,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_25.0_50_20260922170530.csv",
+    "cell": "D03",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.04304726049304
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 239,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_35.0_100_20260922195726.csv",
+    "cell": "D03",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0355378054082393
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 240,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_35.0_100_20260922202034.csv",
+    "cell": "D03",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0349071025848388
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 241,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_35.0_10_20260922132048.csv",
+    "cell": "D03",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0382100939750671
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 242,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_35.0_10_20260922134356.csv",
+    "cell": "D03",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0381562560796737
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 243,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_35.0_50_20260922163048.csv",
+    "cell": "D03",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0339327454566955
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 244,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_35.0_50_20260922165356.csv",
+    "cell": "D03",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.033862505108118
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 245,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_45.0_100_20260922200900.csv",
+    "cell": "D03",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0285457111895084
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 246,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_45.0_10_20260922133222.csv",
+    "cell": "D03",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0314017459750175
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 247,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\D03_6_45.0_50_20260922164222.csv",
+    "cell": "D03",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 85,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0280971601605415
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 248,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_15.0_100_20260922194001.csv",
+    "cell": "E01",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0596082992851734
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 249,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_15.0_10_20260922125913.csv",
+    "cell": "E01",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0625628978013992
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 250,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_15.0_50_20260922161520.csv",
+    "cell": "E01",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0587654039263725
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 251,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_100_20260922190839.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0492494739592075
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 252,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_100_20260922195135.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0485976859927177
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 253,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_100_20260922204251.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0500105023384094
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 254,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_10_20260922120730.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0505749993026256
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 255,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_10_20260922131221.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0507102608680725
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 256,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_10_20260922140337.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0499033220112323
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 257,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_50_20260922154524.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0468663796782493
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 258,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_50_20260922162809.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0465122088789939
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 259,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_25.0_50_20260922171427.csv",
+    "cell": "E01",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0479745790362358
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 260,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_35.0_100_20260922200309.csv",
+    "cell": "E01",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.038564559072256
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 261,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_35.0_100_20260922202616.csv",
+    "cell": "E01",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0377733036875724
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 262,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_35.0_10_20260922132355.csv",
+    "cell": "E01",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0393781810998916
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 263,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_35.0_10_20260922134703.csv",
+    "cell": "E01",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0389514155685901
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 264,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_35.0_50_20260922163946.csv",
+    "cell": "E01",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0366034246981143
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 265,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_35.0_50_20260922170254.csv",
+    "cell": "E01",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0362479835748672
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 266,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_45.0_100_20260922201443.csv",
+    "cell": "E01",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0299619641155004
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 267,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_45.0_10_20260922133529.csv",
+    "cell": "E01",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0320144295692443
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 268,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E01_7_45.0_50_20260922165120.csv",
+    "cell": "E01",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.029255211353302
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 269,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_15.0_100_20260922200442.csv",
+    "cell": "E02",
+    "T": 15.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0599654875695705
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 270,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_15.0_10_20260922131047.csv",
+    "cell": "E02",
+    "T": 15.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.063037484884262
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 271,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_15.0_50_20260922162505.csv",
+    "cell": "E02",
+    "T": 15.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.059798214584589
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 272,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_100_20260922191730.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0478952974081039
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 273,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_100_20260922201616.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0486628301441669
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 274,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_100_20260922210903.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0492025651037693
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 275,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_10_20260922120903.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0496838204562664
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 276,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_10_20260922132221.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0501236319541931
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 277,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_10_20260922141337.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0498933643102645
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 278,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_50_20260922155521.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0455753728747367
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 279,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_50_20260922163639.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.046458538621664
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 280,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_25.0_50_20260922172255.csv",
+    "cell": "E02",
+    "T": 25.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0475488267838954
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 281,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_35.0_100_20260922202923.csv",
+    "cell": "E02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0371956937015056
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 282,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_35.0_100_20260922205230.csv",
+    "cell": "E02",
+    "T": 35.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.03709327429533
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 283,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_35.0_10_20260922133355.csv",
+    "cell": "E02",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0397943705320358
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 284,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_35.0_10_20260922135703.csv",
+    "cell": "E02",
+    "T": 35.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.039029374718666
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 285,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_35.0_50_20260922164813.csv",
+    "cell": "E02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0367240495979785
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 286,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_35.0_50_20260922171121.csv",
+    "cell": "E02",
+    "T": 35.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0357321538031101
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 287,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_45.0_100_20260922204056.csv",
+    "cell": "E02",
+    "T": 45.0,
+    "soc": 100.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0297505278140306
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 288,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_45.0_10_20260922134529.csv",
+    "cell": "E02",
+    "T": 45.0,
+    "soc": 10.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.0322679430246353
+      ]
+    ],
+    "used_for_normal_aging": true
+  },
+  {
+    "index": 289,
+    "source": "中山大学\\自动化测试EIS数据-第四批\\自动化测试EIS数据-第四批\\E02_8_45.0_50_20260922165947.csv",
+    "cell": "E02",
+    "T": 45.0,
+    "soc": 50.0,
+    "soh": 80,
+    "original_points": 25,
+    "saved_points": [
+      [
+        1.0,
+        0.029122894629836
+      ]
+    ],
+    "used_for_normal_aging": true
+  }
+]

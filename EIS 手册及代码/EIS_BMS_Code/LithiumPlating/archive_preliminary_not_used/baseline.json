@@ -1,0 +1,3186 @@
+{
+  "version": "0.1.0",
+  "model_id": "SYSU-aging-20261014-v01",
+  "scope": "同体系同生产批次中大电芯；实测温度/SOC匹配、静置后完整EIS；筛查用途",
+  "training_cells": 17,
+  "conditions": [
+    {
+      "temperature": 15.0,
+      "soc": 10.0,
+      "soh_min": 80,
+      "soh_max": 95,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              38.858494721353054,
+              2
+            ],
+            [
+              85,
+              36.83071304112675,
+              2
+            ],
+            [
+              90,
+              39.364388000000005,
+              3
+            ],
+            [
+              95,
+              38.87889,
+              3
+            ]
+          ],
+          "threshold": 2.089620049999998,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              78.40983500364888,
+              2
+            ],
+            [
+              85,
+              74.98698186988668,
+              2
+            ],
+            [
+              90,
+              69.37419078454766,
+              3
+            ],
+            [
+              95,
+              70.83280014827241,
+              3
+            ]
+          ],
+          "threshold": 16.07780699263887,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              16.14028401672835,
+              2
+            ],
+            [
+              85,
+              16.167196445167,
+              2
+            ],
+            [
+              90,
+              12.570174999999999,
+              3
+            ],
+            [
+              95,
+              11.378449,
+              3
+            ]
+          ],
+          "threshold": 7.219148199999999,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              22.30612002313135,
+              2
+            ],
+            [
+              85,
+              21.09833061695095,
+              2
+            ],
+            [
+              90,
+              18.024702,
+              3
+            ],
+            [
+              95,
+              18.776768999999998,
+              3
+            ]
+          ],
+          "threshold": 5.0675023999999995,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -19.555060864485185,
+              2
+            ],
+            [
+              85,
+              -19.465518852158528,
+              2
+            ],
+            [
+              90,
+              -16.519300805337494,
+              3
+            ],
+            [
+              95,
+              -16.942750230942515,
+              3
+            ]
+          ],
+          "threshold": 4.331157998980395,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.1663314325537185,
+              2
+            ],
+            [
+              85,
+              -0.13634334161869732,
+              2
+            ],
+            [
+              90,
+              -0.19869732138248364,
+              3
+            ],
+            [
+              95,
+              -0.23384844494063892,
+              3
+            ]
+          ],
+          "threshold": 0.2121697663188643,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              21.47604966875441,
+              2
+            ],
+            [
+              85,
+              20.89079591517602,
+              2
+            ],
+            [
+              90,
+              19.230006340733723,
+              3
+            ],
+            [
+              95,
+              19.217369851727582,
+              3
+            ]
+          ],
+          "threshold": 1.0030200563977436,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              18.7971554702978,
+              2
+            ],
+            [
+              85,
+              17.83661348196243,
+              2
+            ],
+            [
+              90,
+              20.596023665974357,
+              3
+            ],
+            [
+              95,
+              20.100304586895025,
+              3
+            ]
+          ],
+          "threshold": 1.765520682278468,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 15.0,
+      "soc": 50.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              36.37192212045195,
+              2
+            ],
+            [
+              85,
+              33.76652952283625,
+              2
+            ],
+            [
+              90,
+              32.609913999999996,
+              3
+            ],
+            [
+              95,
+              33.367112000000006,
+              3
+            ]
+          ],
+          "threshold": 1.6783410380709065,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              68.40237315154937,
+              2
+            ],
+            [
+              85,
+              58.673374399395115,
+              2
+            ],
+            [
+              90,
+              44.50953250488169,
+              3
+            ],
+            [
+              95,
+              45.4187402130095,
+              3
+            ]
+          ],
+          "threshold": 18.624915158417338,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              11.67104626074425,
+              2
+            ],
+            [
+              85,
+              9.2718084342777,
+              2
+            ],
+            [
+              90,
+              5.119607,
+              3
+            ],
+            [
+              95,
+              5.0254827,
+              3
+            ]
+          ],
+          "threshold": 5.722645090000001,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              20.90836502611635,
+              2
+            ],
+            [
+              85,
+              17.39220600575205,
+              2
+            ],
+            [
+              90,
+              10.824289,
+              3
+            ],
+            [
+              95,
+              11.237492,
+              3
+            ]
+          ],
+          "threshold": 6.927880449999998,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -19.427849188628386,
+              2
+            ],
+            [
+              85,
+              -17.31479277960225,
+              2
+            ],
+            [
+              90,
+              -10.72054592513298,
+              3
+            ],
+            [
+              95,
+              -10.99763420286277,
+              3
+            ]
+          ],
+          "threshold": 6.399797635585225,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.30885994847588594,
+              2
+            ],
+            [
+              85,
+              -0.3507072682873097,
+              2
+            ],
+            [
+              90,
+              -0.5095800378227285,
+              3
+            ],
+            [
+              95,
+              -0.47174222139488575,
+              3
+            ]
+          ],
+          "threshold": 0.299778936719887,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              20.794860167733134,
+              2
+            ],
+            [
+              85,
+              20.304012999086183,
+              2
+            ],
+            [
+              90,
+              18.506308751333638,
+              3
+            ],
+            [
+              95,
+              18.603659362277707,
+              3
+            ]
+          ],
+          "threshold": 0.9726918090340974,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              16.13610030806035,
+              2
+            ],
+            [
+              85,
+              15.292064246881193,
+              2
+            ],
+            [
+              90,
+              17.61770418283203,
+              3
+            ],
+            [
+              95,
+              17.284261193342836,
+              3
+            ]
+          ],
+          "threshold": 1.6893393767898814,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 15.0,
+      "soc": 100.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              37.10496798157695,
+              2
+            ],
+            [
+              85,
+              34.988553263247,
+              2
+            ],
+            [
+              90,
+              33.087702,
+              3
+            ],
+            [
+              95,
+              34.02602999999999,
+              3
+            ]
+          ],
+          "threshold": 1.725364581581175,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              79.8519686805514,
+              2
+            ],
+            [
+              85,
+              68.63954068735384,
+              2
+            ],
+            [
+              90,
+              46.65575632309316,
+              3
+            ],
+            [
+              95,
+              50.24424822019665,
+              3
+            ]
+          ],
+          "threshold": 24.948038792334803,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              15.084628481417798,
+              2
+            ],
+            [
+              85,
+              11.862747836858,
+              2
+            ],
+            [
+              90,
+              5.368774,
+              3
+            ],
+            [
+              95,
+              5.8462378,
+              3
+            ]
+          ],
+          "threshold": 9.6702415725,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              25.22789966315025,
+              2
+            ],
+            [
+              85,
+              21.95806521922345,
+              2
+            ],
+            [
+              90,
+              12.788709,
+              3
+            ],
+            [
+              95,
+              14.239859000000001,
+              3
+            ]
+          ],
+          "threshold": 7.641168475000001,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -22.878268529836422,
+              2
+            ],
+            [
+              85,
+              -21.15911981905392,
+              2
+            ],
+            [
+              90,
+              -12.969134371667986,
+              3
+            ],
+            [
+              95,
+              -14.208130233583535,
+              3
+            ]
+          ],
+          "threshold": 7.19638624821947,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.2504925148463708,
+              2
+            ],
+            [
+              85,
+              -0.3154969914010387,
+              2
+            ],
+            [
+              90,
+              -0.5968505080078168,
+              3
+            ],
+            [
+              95,
+              -0.5816250152204551,
+              3
+            ]
+          ],
+          "threshold": 0.465451792607336,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              20.681922788688752,
+              2
+            ],
+            [
+              85,
+              20.163348302094644,
+              2
+            ],
+            [
+              90,
+              18.28602311060312,
+              3
+            ],
+            [
+              95,
+              18.28375177980335,
+              3
+            ]
+          ],
+          "threshold": 0.9612342853174441,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              15.462969008684496,
+              2
+            ],
+            [
+              85,
+              14.65318366446826,
+              2
+            ],
+            [
+              90,
+              16.48238641896596,
+              3
+            ],
+            [
+              95,
+              16.52678803679905,
+              3
+            ]
+          ],
+          "threshold": 1.6685221819459586,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 25.0,
+      "soc": 10.0,
+      "soh_min": 80,
+      "soh_max": 95,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              27.792004868388183,
+              2
+            ],
+            [
+              85,
+              26.2538365398844,
+              2
+            ],
+            [
+              90,
+              26.382431999999998,
+              3
+            ],
+            [
+              95,
+              24.650813,
+              3
+            ]
+          ],
+          "threshold": 3.5191453999999958,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              42.20852732936926,
+              2
+            ],
+            [
+              85,
+              40.02576541522243,
+              2
+            ],
+            [
+              90,
+              36.54309098731167,
+              3
+            ],
+            [
+              95,
+              33.06465337402225,
+              3
+            ]
+          ],
+          "threshold": 11.010897993308355,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              6.046397223447716,
+              2
+            ],
+            [
+              85,
+              6.06306168871615,
+              2
+            ],
+            [
+              90,
+              4.954494,
+              3
+            ],
+            [
+              95,
+              4.1097743,
+              3
+            ]
+          ],
+          "threshold": 2.2111922124999994,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              11.236549820750916,
+              2
+            ],
+            [
+              85,
+              10.517805814743,
+              2
+            ],
+            [
+              90,
+              8.482958,
+              3
+            ],
+            [
+              95,
+              7.6679382,
+              3
+            ]
+          ],
+          "threshold": 4.116642134999998,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -12.452400687076043,
+              2
+            ],
+            [
+              85,
+              -12.293356280237415,
+              2
+            ],
+            [
+              90,
+              -9.709741471597232,
+              3
+            ],
+            [
+              95,
+              -8.940904811186032,
+              3
+            ]
+          ],
+          "threshold": 4.561306588061614,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.401133447052354,
+              2
+            ],
+            [
+              85,
+              -0.3508413400692686,
+              2
+            ],
+            [
+              90,
+              -0.3643018891260518,
+              3
+            ],
+            [
+              95,
+              -0.4016659462086291,
+              3
+            ]
+          ],
+          "threshold": 0.052368349024553736,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              20.5515842360219,
+              2
+            ],
+            [
+              85,
+              19.98889412364262,
+              2
+            ],
+            [
+              90,
+              18.515465418151567,
+              3
+            ],
+            [
+              95,
+              18.516768296038776,
+              3
+            ]
+          ],
+          "threshold": 0.9626415604920351,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              13.322716249541465,
+              2
+            ],
+            [
+              85,
+              12.68221216973387,
+              2
+            ],
+            [
+              90,
+              14.265713608921047,
+              3
+            ],
+            [
+              95,
+              13.532499912531122,
+              3
+            ]
+          ],
+          "threshold": 0.9733776876869107,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              90,
+              47.346636567246435,
+              2
+            ],
+            [
+              95,
+              43.42629794764521,
+              2
+            ]
+          ],
+          "threshold": 7.283386002897839,
+          "calibration_cells": 4,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 25.0,
+      "soc": 50.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              25.458057721455866,
+              2
+            ],
+            [
+              85,
+              22.7660974487662,
+              2
+            ],
+            [
+              90,
+              19.072740999999994,
+              3
+            ],
+            [
+              95,
+              19.259663,
+              3
+            ],
+            [
+              100,
+              13.070962999999999,
+              7
+            ]
+          ],
+          "threshold": 3.846593533333332,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              36.62838492834625,
+              2
+            ],
+            [
+              85,
+              30.925109432020832,
+              2
+            ],
+            [
+              90,
+              23.496617086525816,
+              3
+            ],
+            [
+              95,
+              24.067609147895496,
+              3
+            ],
+            [
+              100,
+              15.668462819731156,
+              7
+            ]
+          ],
+          "threshold": 8.632886825627196,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              4.868532530963384,
+              2
+            ],
+            [
+              85,
+              4.042354489987034,
+              2
+            ],
+            [
+              90,
+              2.8154491,
+              3
+            ],
+            [
+              95,
+              2.7164668,
+              3
+            ],
+            [
+              100,
+              1.8775533333333334,
+              7
+            ]
+          ],
+          "threshold": 1.4341144800000003,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              10.323338986684817,
+              2
+            ],
+            [
+              85,
+              8.323805561910017,
+              2
+            ],
+            [
+              90,
+              4.7751674,
+              3
+            ],
+            [
+              95,
+              4.8381183000000005,
+              3
+            ],
+            [
+              100,
+              4.263781666666667,
+              7
+            ]
+          ],
+          "threshold": 4.01089279,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -11.691094447442316,
+              2
+            ],
+            [
+              85,
+              -9.930774552123749,
+              2
+            ],
+            [
+              90,
+              -5.434701313147608,
+              3
+            ],
+            [
+              95,
+              -5.490107851206661,
+              3
+            ],
+            [
+              100,
+              -1.7395223079771414,
+              7
+            ]
+          ],
+          "threshold": 4.771436760993097,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.5007608553991617,
+              2
+            ],
+            [
+              85,
+              -0.5079744614387143,
+              2
+            ],
+            [
+              90,
+              -0.28978512289485,
+              3
+            ],
+            [
+              95,
+              -0.2862611203770389,
+              3
+            ],
+            [
+              100,
+              0.6844839978696335,
+              7
+            ]
+          ],
+          "threshold": 0.2513340255627365,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              19.90129968480209,
+              2
+            ],
+            [
+              85,
+              19.43294696919212,
+              2
+            ],
+            [
+              90,
+              17.80711878198655,
+              3
+            ],
+            [
+              95,
+              17.793922520867874,
+              3
+            ],
+            [
+              100,
+              15.779049761893338,
+              7
+            ]
+          ],
+          "threshold": 0.8903559390993275,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              11.168867397810953,
+              2
+            ],
+            [
+              85,
+              10.639362122243558,
+              2
+            ],
+            [
+              90,
+              11.680187077208338,
+              3
+            ],
+            [
+              95,
+              11.09773650895491,
+              3
+            ],
+            [
+              100,
+              11.73757937118711,
+              7
+            ]
+          ],
+          "threshold": 1.3092442381504843,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              90,
+              31.275334580340072,
+              2
+            ],
+            [
+              95,
+              30.078531356693983,
+              2
+            ],
+            [
+              100,
+              14.913446213132351,
+              7
+            ]
+          ],
+          "threshold": 3.772739228005636,
+          "calibration_cells": 11,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 25.0,
+      "soc": 100.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              27.739169386525983,
+              2
+            ],
+            [
+              85,
+              25.0997788583239,
+              2
+            ],
+            [
+              90,
+              19.878524000000002,
+              3
+            ],
+            [
+              95,
+              20.188706000000003,
+              3
+            ],
+            [
+              100,
+              14.107822999999996,
+              7
+            ]
+          ],
+          "threshold": 3.492680799999998,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              41.518805945230696,
+              2
+            ],
+            [
+              85,
+              35.424777199266956,
+              2
+            ],
+            [
+              90,
+              24.546402226716346,
+              3
+            ],
+            [
+              95,
+              25.350167655380787,
+              3
+            ],
+            [
+              100,
+              16.43518863047126,
+              7
+            ]
+          ],
+          "threshold": 12.910815638649378,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              5.72064643104865,
+              2
+            ],
+            [
+              85,
+              4.742152368028917,
+              2
+            ],
+            [
+              90,
+              2.9434932,
+              3
+            ],
+            [
+              95,
+              2.9409777,
+              3
+            ],
+            [
+              100,
+              2.1288742,
+              7
+            ]
+          ],
+          "threshold": 2.41157263,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              13.011097908019966,
+              2
+            ],
+            [
+              85,
+              10.865854254613282,
+              2
+            ],
+            [
+              90,
+              5.673316000000001,
+              3
+            ],
+            [
+              95,
+              5.982003,
+              3
+            ],
+            [
+              100,
+              4.6205376000000005,
+              7
+            ]
+          ],
+          "threshold": 5.747687700000001,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -14.467769848956106,
+              2
+            ],
+            [
+              85,
+              -12.628893411660936,
+              2
+            ],
+            [
+              90,
+              -6.345907302452857,
+              3
+            ],
+            [
+              95,
+              -6.823976158355245,
+              3
+            ],
+            [
+              100,
+              -1.8306877809252402,
+              7
+            ]
+          ],
+          "threshold": 6.718053566589001,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.5598634999025687,
+              2
+            ],
+            [
+              85,
+              -0.5867302576362242,
+              2
+            ],
+            [
+              90,
+              -0.41692321843295277,
+              3
+            ],
+            [
+              95,
+              -0.43720455255224056,
+              3
+            ],
+            [
+              100,
+              0.951411627965615,
+              7
+            ]
+          ],
+          "threshold": 0.13758840313571036,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              19.815787897196188,
+              2
+            ],
+            [
+              85,
+              19.28408485706778,
+              2
+            ],
+            [
+              90,
+              17.549202739167633,
+              3
+            ],
+            [
+              95,
+              17.561494452385862,
+              3
+            ],
+            [
+              100,
+              15.601690050759201,
+              7
+            ]
+          ],
+          "threshold": 0.8780747226192931,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              10.828525482619872,
+              2
+            ],
+            [
+              85,
+              10.216234426804233,
+              2
+            ],
+            [
+              90,
+              10.921870206946789,
+              3
+            ],
+            [
+              95,
+              10.451524385907344,
+              3
+            ],
+            [
+              100,
+              12.68236234580155,
+              7
+            ]
+          ],
+          "threshold": 1.0724902605141866,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              90,
+              30.743715018629366,
+              2
+            ],
+            [
+              95,
+              30.735846368514494,
+              2
+            ],
+            [
+              100,
+              15.842330991064985,
+              7
+            ]
+          ],
+          "threshold": 1.5367923184257248,
+          "calibration_cells": 11,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 35.0,
+      "soc": 10.0,
+      "soh_min": 80,
+      "soh_max": 95,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              18.249026034027345,
+              2
+            ],
+            [
+              85,
+              17.808047588914647,
+              2
+            ],
+            [
+              90,
+              16.632377,
+              3
+            ],
+            [
+              95,
+              14.849471999999999,
+              3
+            ]
+          ],
+          "threshold": 3.5932225999999994,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              24.17459096763548,
+              2
+            ],
+            [
+              85,
+              23.301890289744833,
+              2
+            ],
+            [
+              90,
+              20.81058809697434,
+              3
+            ],
+            [
+              95,
+              18.78297822487258,
+              3
+            ]
+          ],
+          "threshold": 5.737769655419735,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              3.2529775635339,
+              2
+            ],
+            [
+              85,
+              3.324476070702025,
+              2
+            ],
+            [
+              90,
+              2.9282412,
+              3
+            ],
+            [
+              95,
+              2.458071,
+              3
+            ]
+          ],
+          "threshold": 0.5504078000000001,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              5.4044085554778,
+              2
+            ],
+            [
+              85,
+              5.33800595439965,
+              2
+            ],
+            [
+              90,
+              3.976856,
+              3
+            ],
+            [
+              95,
+              3.5805797999999998,
+              3
+            ]
+          ],
+          "threshold": 1.9843532449999994,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -6.567495403912639,
+              2
+            ],
+            [
+              85,
+              -6.815745760087744,
+              2
+            ],
+            [
+              90,
+              -4.957890689138459,
+              3
+            ],
+            [
+              95,
+              -4.405268872231412,
+              3
+            ]
+          ],
+          "threshold": 2.4520309723823193,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.27144410871714036,
+              2
+            ],
+            [
+              85,
+              -0.26992007786856465,
+              2
+            ],
+            [
+              90,
+              -0.05908154039809416,
+              3
+            ],
+            [
+              95,
+              -0.04914862638251064,
+              3
+            ]
+          ],
+          "threshold": 0.3162758759882547,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              19.814257137437444,
+              2
+            ],
+            [
+              85,
+              19.294679926374393,
+              2
+            ],
+            [
+              90,
+              17.838935548628175,
+              3
+            ],
+            [
+              95,
+              17.910254259367395,
+              3
+            ]
+          ],
+          "threshold": 0.9301233546435448,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              9.950820234150944,
+              2
+            ],
+            [
+              85,
+              9.723082145666071,
+              2
+            ],
+            [
+              90,
+              10.258082780851659,
+              3
+            ],
+            [
+              95,
+              9.491965205747963,
+              3
+            ]
+          ],
+          "threshold": 1.0200736689068506,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              80,
+              31.58678904813305,
+              2
+            ],
+            [
+              85,
+              31.82058763989771,
+              2
+            ],
+            [
+              90,
+              27.434640405462236,
+              3
+            ],
+            [
+              95,
+              24.190288799976376,
+              3
+            ]
+          ],
+          "threshold": 5.530073578060209,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 35.0,
+      "soc": 50.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              16.224400140345075,
+              2
+            ],
+            [
+              85,
+              14.635568950325249,
+              2
+            ],
+            [
+              90,
+              11.600807,
+              3
+            ],
+            [
+              95,
+              10.971266,
+              3
+            ],
+            [
+              100,
+              6.649125999999999,
+              7
+            ]
+          ],
+          "threshold": 3.2070535000000002,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              20.80886994148906,
+              2
+            ],
+            [
+              85,
+              18.111418227795284,
+              2
+            ],
+            [
+              90,
+              14.249979332779162,
+              3
+            ],
+            [
+              95,
+              13.80172760402326,
+              3
+            ],
+            [
+              100,
+              8.70071844879882,
+              7
+            ]
+          ],
+          "threshold": 4.3803316988333805,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              3.0331749585456502,
+              2
+            ],
+            [
+              85,
+              2.71252088714385,
+              2
+            ],
+            [
+              90,
+              2.2317050000000003,
+              3
+            ],
+            [
+              95,
+              2.0342024999999997,
+              3
+            ],
+            [
+              100,
+              1.7035224,
+              7
+            ]
+          ],
+          "threshold": 0.40166820999999986,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              4.997168900445075,
+              2
+            ],
+            [
+              85,
+              4.16615651920435,
+              2
+            ],
+            [
+              90,
+              2.7358922999999997,
+              3
+            ],
+            [
+              95,
+              2.6961963,
+              3
+            ],
+            [
+              100,
+              2.283162,
+              7
+            ]
+          ],
+          "threshold": 1.6409538900000002,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -6.017365713109261,
+              2
+            ],
+            [
+              85,
+              -5.2718975439968965,
+              2
+            ],
+            [
+              90,
+              -3.032805025335232,
+              3
+            ],
+            [
+              95,
+              -2.949820886339597,
+              3
+            ],
+            [
+              100,
+              -1.5636271798893682,
+              7
+            ]
+          ],
+          "threshold": 2.363681482783174,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.21837197869073527,
+              2
+            ],
+            [
+              85,
+              -0.15412428163829334,
+              2
+            ],
+            [
+              90,
+              0.43390208325787705,
+              3
+            ],
+            [
+              95,
+              0.3176973682696137,
+              3
+            ],
+            [
+              100,
+              1.017386394862006,
+              7
+            ]
+          ],
+          "threshold": 0.40057939045956686,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              19.20607968573151,
+              2
+            ],
+            [
+              85,
+              18.72602455025559,
+              2
+            ],
+            [
+              90,
+              17.220024935132244,
+              3
+            ],
+            [
+              95,
+              17.282963358079,
+              3
+            ],
+            [
+              100,
+              15.394412668272155,
+              7
+            ]
+          ],
+          "threshold": 0.8641481679039501,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              8.357584861016697,
+              2
+            ],
+            [
+              85,
+              8.063603708334401,
+              2
+            ],
+            [
+              90,
+              8.16024413654188,
+              3
+            ],
+            [
+              95,
+              7.769974762330538,
+              3
+            ],
+            [
+              100,
+              6.012303066435461,
+              7
+            ]
+          ],
+          "threshold": 0.8737268689577155,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              80,
+              24.46758326319027,
+              2
+            ],
+            [
+              85,
+              22.115251891155697,
+              2
+            ],
+            [
+              90,
+              17.576792998103592,
+              3
+            ],
+            [
+              95,
+              17.981321637167603,
+              3
+            ],
+            [
+              100,
+              8.296651752729321,
+              7
+            ]
+          ],
+          "threshold": 3.5745546493082068,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 35.0,
+      "soc": 100.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              17.75327417999502,
+              2
+            ],
+            [
+              85,
+              15.99165331572295,
+              2
+            ],
+            [
+              90,
+              11.703069,
+              3
+            ],
+            [
+              95,
+              11.432139,
+              3
+            ],
+            [
+              100,
+              7.288402,
+              7
+            ]
+          ],
+          "threshold": 3.9264755999999967,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              22.745281285684662,
+              2
+            ],
+            [
+              85,
+              19.638833749976627,
+              2
+            ],
+            [
+              90,
+              14.294108989928425,
+              3
+            ],
+            [
+              95,
+              14.116556607886157,
+              3
+            ],
+            [
+              100,
+              9.396135060136636,
+              7
+            ]
+          ],
+          "threshold": 5.994145543327981,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              3.2908728462643246,
+              2
+            ],
+            [
+              85,
+              2.948853070847675,
+              2
+            ],
+            [
+              90,
+              2.3724127000000004,
+              3
+            ],
+            [
+              95,
+              2.2279432,
+              3
+            ],
+            [
+              100,
+              1.917233,
+              7
+            ]
+          ],
+          "threshold": 0.5682818699999999,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              6.1506971251219005,
+              2
+            ],
+            [
+              85,
+              5.23818458896125,
+              2
+            ],
+            [
+              90,
+              2.884813,
+              3
+            ],
+            [
+              95,
+              2.9195026,
+              3
+            ],
+            [
+              100,
+              2.522071,
+              7
+            ]
+          ],
+          "threshold": 2.60824126,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -7.204849327350366,
+              2
+            ],
+            [
+              85,
+              -6.339179268132575,
+              2
+            ],
+            [
+              90,
+              -3.226672313218858,
+              3
+            ],
+            [
+              95,
+              -3.393095527897655,
+              3
+            ],
+            [
+              100,
+              -1.6780036374935763,
+              7
+            ]
+          ],
+          "threshold": 3.6376590302329785,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              -0.35196405708353207,
+              2
+            ],
+            [
+              85,
+              -0.3167761109056628,
+              2
+            ],
+            [
+              90,
+              0.4503818827260243,
+              3
+            ],
+            [
+              95,
+              0.29664934912643953,
+              3
+            ],
+            [
+              100,
+              1.0205239296026765,
+              7
+            ]
+          ],
+          "threshold": 0.4725621708322846,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              19.09095904316366,
+              2
+            ],
+            [
+              85,
+              18.54438970616767,
+              2
+            ],
+            [
+              90,
+              16.98100913702984,
+              3
+            ],
+            [
+              95,
+              17.020484154711376,
+              3
+            ],
+            [
+              100,
+              15.196303633835374,
+              7
+            ]
+          ],
+          "threshold": 0.8510242077355689,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              8.102833822766268,
+              2
+            ],
+            [
+              85,
+              7.736807131037656,
+              2
+            ],
+            [
+              90,
+              7.705937340710122,
+              3
+            ],
+            [
+              95,
+              7.354501308055191,
+              3
+            ],
+            [
+              100,
+              6.650930526636705,
+              7
+            ]
+          ],
+          "threshold": 0.5260945032414408,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              80,
+              24.71839772792388,
+              2
+            ],
+            [
+              85,
+              21.73797277599106,
+              2
+            ],
+            [
+              90,
+              16.301000023364427,
+              3
+            ],
+            [
+              95,
+              15.917124965468888,
+              2
+            ],
+            [
+              100,
+              9.01468520579229,
+              7
+            ]
+          ],
+          "threshold": 2.381792282853959,
+          "calibration_cells": 16,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 45.0,
+      "soc": 10.0,
+      "soh_min": 80,
+      "soh_max": 95,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              12.120956555008899,
+              2
+            ],
+            [
+              85,
+              11.83261256664995,
+              2
+            ],
+            [
+              90,
+              11.602949000000002,
+              3
+            ],
+            [
+              95,
+              9.130063999999997,
+              3
+            ]
+          ],
+          "threshold": 2.873357799999999,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              15.04762062866851,
+              2
+            ],
+            [
+              85,
+              14.784581004804068,
+              2
+            ],
+            [
+              90,
+              14.360141089020441,
+              3
+            ],
+            [
+              95,
+              11.528863640203909,
+              3
+            ]
+          ],
+          "threshold": 3.6612593412165646,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              2.4862255668267004,
+              2
+            ],
+            [
+              85,
+              2.5215684436261,
+              2
+            ],
+            [
+              90,
+              2.3447289999999996,
+              3
+            ],
+            [
+              95,
+              2.0208207,
+              3
+            ]
+          ],
+          "threshold": 0.2524670549999999,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              2.95935268513855,
+              2
+            ],
+            [
+              85,
+              2.85124115180215,
+              2
+            ],
+            [
+              90,
+              2.8365690000000003,
+              3
+            ],
+            [
+              95,
+              2.2433642,
+              3
+            ]
+          ],
+          "threshold": 0.7659192099999997,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -3.652676284678882,
+              2
+            ],
+            [
+              85,
+              -3.7776791742850984,
+              2
+            ],
+            [
+              90,
+              -3.370471986027555,
+              3
+            ],
+            [
+              95,
+              -2.492848155467172,
+              3
+            ]
+          ],
+          "threshold": 1.2124111021084902,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              0.20041040368886942,
+              2
+            ],
+            [
+              85,
+              0.19744445922149192,
+              2
+            ],
+            [
+              90,
+              0.2952835323863044,
+              3
+            ],
+            [
+              95,
+              0.520604782192988,
+              3
+            ]
+          ],
+          "threshold": 0.4329023471331262,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              19.26109043817354,
+              2
+            ],
+            [
+              85,
+              18.677051202231933,
+              2
+            ],
+            [
+              90,
+              17.4288675841709,
+              3
+            ],
+            [
+              95,
+              17.47571142265588,
+              3
+            ]
+          ],
+          "threshold": 0.9038190656221954,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              7.927717743914238,
+              2
+            ],
+            [
+              85,
+              7.722450258474822,
+              2
+            ],
+            [
+              90,
+              7.521197011956971,
+              3
+            ],
+            [
+              95,
+              6.884003254773162,
+              3
+            ]
+          ],
+          "threshold": 1.0076166682317886,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              80,
+              17.435367844194268,
+              2
+            ],
+            [
+              85,
+              17.671521938253857,
+              2
+            ],
+            [
+              90,
+              17.693585066739946,
+              3
+            ],
+            [
+              95,
+              13.429325387862761,
+              3
+            ]
+          ],
+          "threshold": 5.596755880217227,
+          "calibration_cells": 10,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 45.0,
+      "soc": 50.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              10.1761845871806,
+              2
+            ],
+            [
+              85,
+              9.50100086629395,
+              2
+            ],
+            [
+              90,
+              8.258272000000002,
+              3
+            ],
+            [
+              95,
+              6.5852900000000005,
+              3
+            ],
+            [
+              100,
+              3.5125194999999962,
+              7
+            ]
+          ],
+          "threshold": 2.2735038000000034,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              12.806683190383739,
+              2
+            ],
+            [
+              85,
+              11.588157205919027,
+              2
+            ],
+            [
+              90,
+              10.625405941148102,
+              3
+            ],
+            [
+              95,
+              8.4949223550656,
+              3
+            ],
+            [
+              100,
+              4.611186968184242,
+              7
+            ]
+          ],
+          "threshold": 2.78987551817054,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              2.4785423884168,
+              2
+            ],
+            [
+              85,
+              2.29404878336935,
+              2
+            ],
+            [
+              90,
+              2.0762868,
+              3
+            ],
+            [
+              95,
+              1.8244552,
+              3
+            ],
+            [
+              100,
+              1.6187835,
+              7
+            ]
+          ],
+          "threshold": 0.17200622000000015,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              2.6621577562764003,
+              2
+            ],
+            [
+              85,
+              2.39481055177745,
+              2
+            ],
+            [
+              90,
+              2.1547495999999997,
+              3
+            ],
+            [
+              95,
+              1.8192495,
+              3
+            ],
+            [
+              100,
+              0.9932626999999999,
+              7
+            ]
+          ],
+          "threshold": 0.5788083900000001,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -3.2848732903901565,
+              2
+            ],
+            [
+              85,
+              -3.0813520828979852,
+              2
+            ],
+            [
+              90,
+              -2.315048589630311,
+              3
+            ],
+            [
+              95,
+              -2.0328316432289406,
+              3
+            ],
+            [
+              100,
+              -1.6787789728579763,
+              7
+            ]
+          ],
+          "threshold": 0.8834118151620544,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              0.3653951412757536,
+              2
+            ],
+            [
+              85,
+              0.4369111454610816,
+              2
+            ],
+            [
+              90,
+              0.6413399373381694,
+              3
+            ],
+            [
+              95,
+              0.6851318693355629,
+              3
+            ],
+            [
+              100,
+              1.0269097063760717,
+              7
+            ]
+          ],
+          "threshold": 0.3506664294247283,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              18.58056581743726,
+              2
+            ],
+            [
+              85,
+              18.151408941408373,
+              2
+            ],
+            [
+              90,
+              16.749614750331343,
+              3
+            ],
+            [
+              95,
+              16.875009924170737,
+              3
+            ],
+            [
+              100,
+              15.380964292743068,
+              7
+            ]
+          ],
+          "threshold": 0.8437504962085369,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              6.566128217033302,
+              2
+            ],
+            [
+              85,
+              6.360497841873036,
+              2
+            ],
+            [
+              90,
+              6.028312457037909,
+              3
+            ],
+            [
+              95,
+              5.272550510547692,
+              3
+            ],
+            [
+              100,
+              3.021833378238039,
+              7
+            ]
+          ],
+          "threshold": 0.9123340456642002,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              80,
+              12.911190289392534,
+              2
+            ],
+            [
+              85,
+              12.086629174736961,
+              2
+            ],
+            [
+              90,
+              11.251392731173913,
+              3
+            ],
+            [
+              95,
+              9.101493924460781,
+              3
+            ],
+            [
+              100,
+              5.032484337498785,
+              6
+            ]
+          ],
+          "threshold": 3.4759690063206836,
+          "calibration_cells": 16,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    },
+    {
+      "temperature": 45.0,
+      "soc": 100.0,
+      "soh_min": 80,
+      "soh_max": 100,
+      "features": {
+        "span_1_1000": {
+          "knots": [
+            [
+              80,
+              11.028578504919999,
+              2
+            ],
+            [
+              85,
+              10.1525150239468,
+              2
+            ],
+            [
+              90,
+              8.122105000000001,
+              3
+            ],
+            [
+              95,
+              6.603721,
+              3
+            ],
+            [
+              100,
+              3.5224899999999995,
+              7
+            ]
+          ],
+          "threshold": 2.706908099999999,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "P_0.1Hz": {
+          "knots": [
+            [
+              80,
+              13.635346937057108,
+              2
+            ],
+            [
+              85,
+              12.188174758949584,
+              2
+            ],
+            [
+              90,
+              10.323894108863634,
+              3
+            ],
+            [
+              95,
+              8.492056318036184,
+              3
+            ],
+            [
+              100,
+              4.973129496144837,
+              7
+            ]
+          ],
+          "threshold": 3.1105860557967016,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "minusIm_0.1Hz": {
+          "knots": [
+            [
+              80,
+              2.6064667617901502,
+              2
+            ],
+            [
+              85,
+              2.45046429336065,
+              2
+            ],
+            [
+              90,
+              2.2599946,
+              3
+            ],
+            [
+              95,
+              2.0205593,
+              3
+            ],
+            [
+              100,
+              1.8313894,
+              7
+            ]
+          ],
+          "threshold": 0.1754559599999999,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "arc_peak": {
+          "knots": [
+            [
+              80,
+              3.1240187818183998,
+              2
+            ],
+            [
+              85,
+              2.8030939865857,
+              2
+            ],
+            [
+              90,
+              1.9963756000000001,
+              3
+            ],
+            [
+              95,
+              1.6652768,
+              3
+            ],
+            [
+              100,
+              0.9561593,
+              7
+            ]
+          ],
+          "threshold": 1.0988692599999996,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "phase_1Hz": {
+          "knots": [
+            [
+              80,
+              -3.6787846200539565,
+              2
+            ],
+            [
+              85,
+              -3.432801087114579,
+              2
+            ],
+            [
+              90,
+              -2.3425908310699266,
+              3
+            ],
+            [
+              95,
+              -2.118954865785514,
+              3
+            ],
+            [
+              100,
+              -1.8628223473608951,
+              7
+            ]
+          ],
+          "threshold": 1.4337787083482907,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "LF_slope": {
+          "knots": [
+            [
+              80,
+              0.308970027414358,
+              2
+            ],
+            [
+              85,
+              0.40903072150392644,
+              2
+            ],
+            [
+              90,
+              0.7742300609731156,
+              3
+            ],
+            [
+              95,
+              0.7598476911482778,
+              3
+            ],
+            [
+              100,
+              0.9181708863464755,
+              7
+            ]
+          ],
+          "threshold": 0.43361915310782717,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "R0_cross": {
+          "knots": [
+            [
+              80,
+              18.44928759050689,
+              2
+            ],
+            [
+              85,
+              17.984919252893565,
+              2
+            ],
+            [
+              90,
+              16.53420781710178,
+              3
+            ],
+            [
+              95,
+              16.639352577839272,
+              3
+            ],
+            [
+              100,
+              14.979274295900035,
+              7
+            ]
+          ],
+          "threshold": 0.8319676288919636,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "span_10_1000": {
+          "knots": [
+            [
+              80,
+              6.5543334323163975,
+              2
+            ],
+            [
+              85,
+              6.278848124767556,
+              2
+            ],
+            [
+              90,
+              5.812246150350102,
+              3
+            ],
+            [
+              95,
+              5.080706251355121,
+              3
+            ],
+            [
+              100,
+              3.0475919322469007,
+              7
+            ]
+          ],
+          "threshold": 0.6458226908248831,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        },
+        "Rarc": {
+          "knots": [
+            [
+              80,
+              13.212243745869827,
+              2
+            ],
+            [
+              85,
+              12.085895261782941,
+              2
+            ],
+            [
+              90,
+              10.121004954219973,
+              3
+            ],
+            [
+              95,
+              8.223438467168638,
+              3
+            ],
+            [
+              100,
+              5.112446417539128,
+              7
+            ]
+          ],
+          "threshold": 3.3928623274736514,
+          "calibration_cells": 17,
+          "threshold_method": "max(normal-cell LOOCV directed residual q95, 5% baseline magnitude, numerical floor)"
+        }
+      }
+    }
+  ],
+  "decision": "min(max(polarization scores), max(shape scores)) > 1",
+  "limitations": [
+    "小样本留一阈值不是独立验证的特异度",
+    "深理工低温造样标签不是独立析锂真值",
+    "跨仪器偏差与温度/静置差异尚未量化"
+  ],
+  "reference_sha256": "bcdbbeb654bb4fdcae48d56e7eeaff368111922d25f3d147ca339c958b6b0c16"
+}
